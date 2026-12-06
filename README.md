@@ -22,3 +22,5 @@ Server-side Vercel routing middleware on every request. Visitors must submit the
 
 ## Communitas Lucis / Research Commons
 Founder catalog preserved byte-for-byte. Community conversations are public GitHub issues, independently attributed and never used to alter archive records. In-site reader, topic filters, draft composer, preview, GitHub publication and cross-thread collaboration links. See COMMUNITY.md. Posting and replying require GitHub login; direct in-site authenticated writes need a separate configured backend. JS syntax and literal DOM references checked; live browser/network tests pending.
+
+A proposed dedicated database schema is staged at backend/commons-schema.sql; it has not been applied. The existing AureFact database is untouched. Archive revisions have no client write permissions; signed-in community inserts default to pending for owner moderation. Complete database provisioning, two-user RLS tests, abuse controls, native sign-in and posting UI before enabling native writes.
