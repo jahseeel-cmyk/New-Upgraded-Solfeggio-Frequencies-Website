@@ -9,3 +9,6 @@ Full history/privacy/rights audit, confirm licenses, restore original audio/art 
 
 ## Static checks
 Unique IDs, finite positive frequencies below Nyquist, phase arrays match, exact-additive triads residual <= 4.547473508864641e-13 Hz; JavaScript parsed and literal DOM IDs resolved. Browser testing pending.
+
+## Arbor Lucis network (2026-12-06)
+Integrated Tree of Light navigation: 10 selectable domains, 22 selectable paths, 11 research gates (Oculus proposed), five live mathematical models, four additional harmonic references. Totals: 93 frequency references, 132 indexed research records, nine chapters. Ten curated gate summaries in research-library/arbor-lucis.md. Exact source selection and in-page archive reader. Static JavaScript syntax, data integrity, graph counts, DOM references and a minimal mock-DOM interaction harness checked; actual browser layout, Web Audio, Vercel preview and production deployment remain unverified. No clinical or physical claims. Original research repository remains private.
