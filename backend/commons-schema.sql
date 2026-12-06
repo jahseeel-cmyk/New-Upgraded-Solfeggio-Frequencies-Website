@@ -1,4 +1,4 @@
--- Staged schema for a NEW dedicated Genesis database. Not deployed.
+-- Genesis Research Commons v1; dedicated database only.
 -- Never apply to AureFact. Verify RLS before exposing the Data API.
 begin;
 create table public.genesis_archive_revisions (
@@ -21,7 +21,7 @@ create table public.genesis_contributions (
  title text not null check(length(trim(title)) between 1 and 100),
  body text not null check(length(trim(body)) between 1 and 12000),
  evidence text not null check(evidence in ('Question / interpretation','Mathematical derivation','Numerical simulation','Digital signal analysis','Physical observation','External literature','Proposal / hypothesis')),
- source_url text check(source_url is null or (length(source_url)<=1000 and source_url ~ '^https?://')),
+ source_url text check(source_url is null or length(source_url)<=1000),
  parent_id uuid references public.genesis_contributions(id),
  status text not null default 'pending' check(status in ('pending','published','hidden')),
  created_at timestamptz not null default now()
@@ -38,8 +38,25 @@ grant insert(display_name,kind,source_ref,archive_revision_id,title,body,evidenc
 create policy archive_public_read on public.genesis_archive_revisions for select to anon,authenticated using(true);
 create policy contributions_public_read on public.genesis_contributions for select to anon,authenticated using(status='published');
 create policy contributions_own_read on public.genesis_contributions for select to authenticated using(author_id=(select auth.uid()));
-create policy contributions_own_insert on public.genesis_contributions for insert to authenticated with check(author_id=(select auth.uid()) and status='pending' and coalesce((select (auth.jwt()->>'is_anonymous')::boolean),false)=false);
+create policy contributions_own_insert on public.genesis_contributions for insert to authenticated with check(author_id=(select auth.uid()) and status='pending' and coalesce((select (auth.jwt()->>'is_anonymous')::boolean),false)=false and (parent_id is null or exists (select 1 from public.genesis_contributions parent where parent.id=genesis_contributions.parent_id and parent.status='published' and parent.parent_id is null)));
 -- No community UPDATE/DELETE access. Corrections are new contributions.
+grant all on public.genesis_archive_revisions,public.genesis_contributions to service_role;
+create table public.genesis_reports (
+ id uuid primary key default gen_random_uuid(),
+ reporter_id uuid not null default auth.uid(),
+ contribution_id uuid not null references public.genesis_contributions(id),
+ reason text not null check(length(trim(reason)) between 5 and 500),
+ created_at timestamptz not null default now(),
+ unique(reporter_id,contribution_id)
+);
+alter table public.genesis_reports enable row level security;
+revoke all on public.genesis_reports from public,anon,authenticated;
+grant insert(contribution_id,reason) on public.genesis_reports to authenticated;
+grant select on public.genesis_reports to authenticated;
+grant all on public.genesis_reports to service_role;
+create policy reports_own_read on public.genesis_reports for select to authenticated using(reporter_id=(select auth.uid()));
+create policy reports_own_insert on public.genesis_reports for insert to authenticated with check(reporter_id=(select auth.uid()) and coalesce((select (auth.jwt()->>'is_anonymous')::boolean),false)=false and exists(select 1 from public.genesis_contributions c where c.id=genesis_reports.contribution_id and c.status='published'));
+
 -- Owner-only archive revision creation and moderation via trusted admin.
 -- Do not expose service-role or secret keys. Before launch, verify parent visibility,
 -- sign-in/email settings, quotas/anti-abuse, ownership, moderation, RLS, and deletion requests.
