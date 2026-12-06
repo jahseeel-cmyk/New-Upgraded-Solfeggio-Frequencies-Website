@@ -1,0 +1,29 @@
+name: Validate preserved Genesis visualizers
+
+on:
+  pull_request:
+    paths:
+      - 'media/**'
+      - 'catalog.json'
+      - 'atlas.js'
+      - 'scripts/verify-visualizers.py'
+      - 'tests/media.test.js'
+      - '.github/workflows/*visualizers.yml'
+  workflow_dispatch:
+
+# Validation only: never download replacements, commit assets, or push to main.
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install media decoder
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Verify replacement identity, decoding, motion and soundtrack
+        run: python3 scripts/verify-visualizers.py
+      - name: Verify browser associations and preservation policy
+        run: node --test tests/media.test.js
