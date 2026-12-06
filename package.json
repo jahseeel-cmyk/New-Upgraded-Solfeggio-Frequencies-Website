@@ -1,0 +1,11 @@
+{
+  "name": "genesis-harmonic-atlas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/intent.test.js"
+  },
+  "dependencies": {
+    "@vercel/functions": "3.11.4"
+  }
+}

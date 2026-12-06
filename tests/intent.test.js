@@ -1,0 +1,15 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { makeGate } from "../proxy.js";
+const site="https://genesis.example";
+const now=1800000000;
+const handle=makeGate({secret:"a-long-local-test-secret-not-production",nowFn:()=>now,ipFn:r=>r.headers.get("x-test-ip"),nextFn:()=>new Response("SITE",{status:200})});
+const req=(path="/",ip="192.0.2.1",cookie="",opts={})=>new Request(site+path,{...opts,headers:{"x-test-ip":ip,...(cookie?{cookie}:{}),...opts.headers}});
+const choose=(choice,returnTo="/#arbor",ip="192.0.2.1",cookie="",origin=site)=>handle(req("/__genesis_intent/choice",ip,cookie,{method:"POST",headers:{origin,"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams({choice,returnTo})}));
+test("new visitors see both exact choices and no atlas",async()=>{const r=await handle(req());const html=await r.text();assert.match(html,/I Am of best intentions and will only use this for good ad infinitum/);assert.match(html,/I’m up to no good/);assert.doesNotMatch(html,/SITE/);assert.equal(r.headers.get("cache-control"),"private, no-store, max-age=0")});
+test("accept remembers browser and original deep link",async()=>{const r=await choose("accept");assert.equal(r.status,303);assert.equal(r.headers.get("location"),"/#arbor");const c=r.headers.get("set-cookie");assert.match(c,/HttpOnly/);assert.match(c,/Secure/);assert.equal(await(await handle(req("/catalog.json","192.0.2.1",c.split(";")[0]))).text(),"SITE")});
+test("new IP and new browser must accept",async()=>{const c=(await choose("accept")).headers.get("set-cookie").split(";")[0];assert.match(await(await handle(req("/","192.0.2.2",c))).text(),/Gate of Intention/);assert.match(await(await handle(req())).text(),/Gate of Intention/)});
+test("decline clears cookie and leaves domain",async()=>{const c=(await choose("accept")).headers.get("set-cookie").split(";")[0];const r=await choose("decline","/","192.0.2.1",c);assert.equal(r.headers.get("location"),"https://example.com/");assert.match(r.headers.get("set-cookie"),/Max-Age=0/)});
+test("no GET acceptance or cross-origin POST",async()=>{assert.equal((await handle(req("/__genesis_intent/choice?choice=accept"))).headers.get("location"),"/");assert.equal((await choose("accept","/","192.0.2.1","","https://evil.example")).status,403)});
+test("direct navigation protected and non-navigation denied",async()=>{assert.match(await(await handle(req("/research-library/arbor-lucis.md"))).text(),/Gate of Intention/);assert.equal((await handle(req("/catalog.json","192.0.2.1","",{headers:{"sec-fetch-mode":"cors"}}))).status,403)});
+test("reject open redirect and altered signed token",async()=>{const r=await choose("accept","//evil.example");assert.equal(r.headers.get("location"),"/");let c=r.headers.get("set-cookie").split(";")[0];c=c.slice(0,-1)+(c.endsWith("a")?"b":"a");assert.match(await(await handle(req("/","192.0.2.1",c))).text(),/Gate of Intention/)});
