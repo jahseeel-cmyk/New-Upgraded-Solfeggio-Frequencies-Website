@@ -84,3 +84,37 @@ Independent code review found no confirmed blocker in the studio/math/media chan
 - These are actual desktop browser-engine executions with emulated mobile viewports/input, **not physical iPhone/Android tests**. Native media decoded and clocks advanced; speaker output and device-specific saving/background behavior remain unverified. Local HTTP 206 tests validate the fixture/client path, not Vercel's production gate or range behavior.
 
 The read-only `studio-tests.yml` and media-validation workflows are prepared for pull requests/manual dispatch; they were not run on GitHub in this session. Website review/publication remains held to avoid an automatic Vercel deployment while the known rate-limit failure is unresolved.
+
+## Release continuation — 2026-12-06, after the owner resolved hosting
+
+This entry supersedes the earlier deployment hold. The owner reported Vercel fixed;
+the tested branch was pushed and [PR #11](https://github.com/jahseeel-cmyk/New-Upgraded-Solfeggio-Frequencies-Website/pull/11)
+opened. Vercel preview `dpl_EhjgCxZq7pqvszdBgbc3yP8XN78w` reached READY for
+`610818f25573a1c27d2adb951aa0f39d5c2536df`. Independent code review found no new
+runtime blocker; the existing gate, data, schema and media remain unchanged.
+
+GitHub media validation passed. The first browser CI run (`47682678467`) passed
+300 checks, including all WebKit videos, but failed the 18 Chromium video checks
+while waiting for decoded frames before requesting playback. Local Chromium had
+passed the same assertions. A local comparison of the CI bundled browser also
+played the clips, so absent codecs were not established as the cause. The CI
+runtime now explicitly targets stable Chrome (`CHROMIUM_CHANNEL=chrome`,
+installed with Playwright), and the test scrolls to the player and starts playback
+before requiring decoded frames: `preload=metadata` does not promise a decoded
+frame. The complete video/motion/download/range checks remain mandatory. The Node setup
+action is pinned to its resolved v4 commit. No media re-encoding or application
+logic change is included in this CI correction.
+
+The public alias was still serving deployment `dpl_5NN81DsaCJZ3ju1V6nRbJttpUgnw`,
+commit `4aec62c0`, before this release. An accepted request returned the old g528
+clip (2,836,453 bytes), not the verified 6,003,985-byte replacement. Production
+acceptance was intermittent from Cloud: cookies were retained and sent, but some
+requests returned 403 or the gate again. Another session successfully entered.
+This is consistent with variable request identity but does not prove the cause;
+the gate was not altered. Verify the new production SHA, assets and ranges after
+CI and merge, and distinguish hosted checks from physical-device certification.
+
+Automatic approval review refused creation of a protected-preview share URL
+because it grants access to anyone holding the URL. No share link or bypass grant
+was created. Authenticated deployment metadata and public production checks are
+used instead; no protection setting was changed.

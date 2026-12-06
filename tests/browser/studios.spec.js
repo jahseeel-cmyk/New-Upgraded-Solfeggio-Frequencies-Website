@@ -104,6 +104,9 @@ for (const id of videos) {
     const video = page.locator('#trackVideo');
     await expect(video).toHaveAttribute('src', new RegExp(`^/media/${id}\\.mp4\\?v=[a-f0-9]{12}$`));
     await expect(video).toHaveAttribute('playsinline', '');
+    // Approach the player and request playback; preload=metadata need not decode a frame.
+    await video.scrollIntoViewIfNeeded();
+    await video.evaluate(v => v.play());
     await expect.poll(() => video.evaluate(v => v.readyState)).toBeGreaterThanOrEqual(2);
     expect(await video.evaluate(v => v.duration)).toBeCloseTo(20, 1);
     expect(await video.evaluate(v => v.canPlayType('video/mp4; codecs="avc1.640028, mp4a.40.2"'))).not.toBe('');
