@@ -1,0 +1,129 @@
+.difference-explorer {
+  margin-bottom: 1.2rem;
+  scroll-margin-top: 7rem;
+}
+
+.difference-explorer h2,
+.difference-explorer h3 {
+  margin-top: 0;
+}
+
+.difference-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 1rem;
+}
+
+.difference-anchors {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .65rem;
+}
+
+.difference-anchors > div {
+  display: grid;
+  align-content: start;
+  gap: .25rem;
+}
+
+.difference-anchors select {
+  min-height: 44px;
+  width: 100%;
+}
+
+.difference-equation {
+  color: var(--gold);
+  font-size: clamp(1.25rem, 4vw, 2rem);
+  font-variant-numeric: tabular-nums;
+  margin: 1rem 0 .6rem;
+}
+
+.difference-axis {
+  margin: 1rem .32rem;
+}
+
+.difference-axis-track {
+  position: relative;
+  height: .25rem;
+  background: var(--line);
+  border-radius: 99px;
+}
+
+.difference-axis-bar {
+  position: absolute;
+  inset-inline-start: var(--pair-start);
+  width: var(--pair-length);
+  height: 100%;
+  background: var(--gold);
+}
+
+.difference-axis-bar::before,
+.difference-axis-bar::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: .64rem;
+  height: .64rem;
+  background: var(--gold);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.difference-axis-bar::before { left: 0; }
+.difference-axis-bar::after { left: 100%; }
+
+.difference-axis-labels {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: .85rem;
+  margin-top: .45rem;
+}
+
+.difference-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.difference-table th,
+.difference-table td {
+  text-align: left;
+  padding: .45rem .3rem;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.difference-table thead th { color: var(--muted); }
+
+.difference-pair-buttons,
+.difference-families {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+}
+
+.difference-pair-buttons button,
+.difference-families button {
+  min-height: 44px;
+  padding-inline: .7rem;
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.difference-explorer button[aria-pressed='true'] {
+  color: #172221;
+  background: var(--gold);
+  border-color: var(--gold);
+}
+
+.difference-explorer > p:last-child { margin-bottom: 0; }
+
+@media (max-width: 720px) {
+  .difference-layout { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 425px) {
+  .difference-anchors { grid-template-columns: minmax(0, 1fr); }
+}

@@ -1,0 +1,26 @@
+.catalog-directory { margin: 0 0 2rem; }
+.catalog-directory h2 { font-size: 1.7rem; }
+.catalog-directory .route-card { min-height: 13rem; }
+.catalog-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: .8rem;
+  margin: 1rem 0;
+}
+.catalog-controls input, .catalog-controls select {
+  display: block;
+  min-width: 0;
+  width: 100%;
+  min-height: 44px;
+  margin-top: .25rem;
+}
+.catalog-card { min-width: 0; overflow-wrap: anywhere; }
+.catalog-card .actions { margin-top: auto; padding-top: .65rem; gap: .5rem; }
+.catalog-card .actions a, .catalog-card .actions button { min-height: 44px; }
+.catalog-card button[aria-pressed=true] { color: #172221; background: var(--gold); }
+.catalog-comparison table { min-width: 32rem; }
+.catalog-comparison th, .catalog-comparison td { vertical-align: top; }
+.catalog-comparison thead th { max-width: 15rem; white-space: normal; }
+.catalog-comparison th:first-child { text-align: left; }
+.catalog-comparison small { display: block; }
+.catalog-comparison .frequency-table-scroll:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }

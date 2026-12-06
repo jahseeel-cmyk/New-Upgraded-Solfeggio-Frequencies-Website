@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare Hebrew glyph forms and explore the symbolic geometry studied in Project π.">
+  <title>GENESIS · Symbol catalog</title>
+  <link rel="stylesheet" href="/genesis.css">
+  <link rel="stylesheet" href="/symbols.css">
+  <noscript><style>.site-nav{display:flex!important}.nav-toggle{display:none!important}</style></noscript>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=1">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=1">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=1">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#142322">
+  <script defer src="/navigation.js"></script>
+  <script defer src="/atlas-data.js"></script>
+  <script defer src="/symbols-data.js"></script>
+  <script defer src="/symbols.js"></script>
+</head>
+<body data-page="symbols">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Genesis home"><strong>GENESIS / π</strong></a>
+    <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ Menu</button>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/">Home</a><a href="/tree.html">Tree of Light</a><a href="/frequencies.html">Frequencies</a>
+      <a href="/geometry.html">Geometry</a><a href="/labs.html">Laboratories</a><a href="/learn.html">Learn</a>
+      <a href="/research.html">Research Archive</a><a href="/community.html">Community</a>
+    </nav>
+  </header>
+
+  <main class="page-shell" id="main">
+    <div class="crumb"><a href="/">Home</a> / <a href="/catalogs.html">Catalogs</a> / Symbols</div>
+    <div class="page-intro symbol-intro">
+      <h1>Symbol catalog</h1>
+      <p>Explore Hebrew letter forms, seal-derived models and symbolic geometry. Compare calculated pitches and follow each source into the listening studios and research archive.</p>
+    </div>
+    <nav class="actions" aria-label="Research catalogs">
+      <a href="/catalogs.html">All catalogs</a><a href="/frequencies.html#library">Frequencies</a>
+      <a href="/symbols.html" aria-current="page">Symbols</a><a href="/branches.html">Research branches</a>
+    </nav>
+
+    <section aria-labelledby="symbolBrowse">
+      <h2 id="symbolBrowse">Browse symbols</h2>
+      <noscript><p>Enable JavaScript to search and compare symbols. The <a href="/research-library/pi22_photonic_sonification.md">Hebrew geometry study</a> and the <a href="/research-library/pi_3d_v37.md">comparative triad study</a> are available directly.</p></noscript>
+      <form id="symbolFilters" class="symbol-filters" role="search" hidden>
+        <div><label for="symbolSearch">Find a symbol</label><input id="symbolSearch" type="search" placeholder="Try Shin, ך or Metatron" autocomplete="off"></div>
+        <div><label for="symbolFamily">Symbol family</label><select id="symbolFamily">
+          <option value="">All families</option><option value="letter">Hebrew letters</option><option value="final">Hebrew final forms</option>
+          <option value="seal">Seal-derived models</option><option value="geometry">Symbolic geometry</option>
+        </select></div>
+        <button type="reset" class="secondary">Reset filters</button>
+      </form>
+      <p id="symbolStatus" role="status" class="muted"></p>
+      <div class="symbol-layout">
+        <ul id="symbolResults" class="symbol-results" aria-label="Matching symbols"></ul>
+        <article id="symbolDetail" class="panel symbol-detail" aria-labelledby="symbolTitle" hidden>
+          <p class="eyebrow" id="symbolKind"></p>
+          <h2 id="symbolTitle" tabindex="-1"></h2>
+          <div id="symbolDrawing" class="symbol-drawing"></div>
+          <p id="symbolDescription"></p>
+          <p id="symbolEvidence" class="muted"></p>
+          <section class="symbol-compare" id="symbolComparePanel" aria-labelledby="symbolCompareTitle" hidden>
+            <h3 id="symbolCompareTitle">Compare glyph pitches</h3>
+            <div class="symbol-filters symbol-compare-controls">
+              <div><label for="symbolCompare">Second glyph</label><select id="symbolCompare"></select></div>
+              <div><label for="symbolPitch">Pitch display</label><select id="symbolPitch">
+                <option value="fundamental">Model fundamental</option><option value="contrast">Published contrast pitch</option>
+              </select></div>
+            </div>
+            <p id="symbolPitchContext" class="muted"></p>
+            <ul id="symbolPitchBars" class="symbol-pitches" aria-label="Frequency comparison"></ul>
+            <p id="symbolDifference" class="mono" role="status"></p>
+          </section>
+          <div id="symbolLinks" class="actions"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-nav"><a href="/">Home</a><a href="/tree.html">Tree of Light</a><a href="/frequencies.html">Frequencies</a>
+      <a href="/geometry.html">Geometry</a><a href="/labs.html">Laboratories</a><a href="/learn.html">Learn</a>
+      <a href="/research.html">Research Archive</a><a href="/community.html">Community</a></div>
+    GENESIS · A gift to humanity. Project π, founded December 2, 2026.
+    <p>IAM Lux ex unitate, harmonia ex diversitate!</p>
+    <div class="support-footer"><a href="/support.html">Support Genesis</a><span aria-hidden="true"> · </span><a href="https://cash.app/pay/link/vlrjavu2" target="_blank" rel="noopener noreferrer">Donate via Cash App</a></div>
+  </footer>
+</body>
+</html>

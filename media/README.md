@@ -1,2 +1,5 @@
-# Genesis replacement moving visualizers
-All nine g174–g963 MP4s are the owner-uploaded replacement exports. Git blob hashes and byte counts are in visualizers.json; the website uses matching cache-busted local paths, without the obsolete campaign-host fallback. Do not replace these with the earlier static exports. The MP4s are illustrative, with pre-rendered soundtracks; the live geometry is computed independently from the exact selected catalog values.
+# Archived Genesis visualizer exports
+
+All nine g174–g963 MP4s are the owner-uploaded replacement exports. Their Git blob hashes and byte counts are recorded in [visualizers.json](visualizers.json). The studios now use live calculated geometry and do not link or load the prerecorded videos. Retain these archival bytes and the unique root `g963.mp4`.
+
+The exports are illustrative and contain prerecorded soundtracks. The live geometry uses the exact selected catalog values. The [media audit](AUDIT-2026-12-06.md) records the earlier decoding and motion checks.

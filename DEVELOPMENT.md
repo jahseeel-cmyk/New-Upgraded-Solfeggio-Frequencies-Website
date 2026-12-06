@@ -118,3 +118,40 @@ Automatic approval review refused creation of a protected-preview share URL
 because it grants access to anyone holding the URL. No share link or bypass grant
 was created. Authenticated deployment metadata and public production checks are
 used instead; no protection setting was changed.
+
+## Catalogs and interactive studies — 2026-12-06
+
+The production baseline `c916c68` delivered the revised listening studios through
+website PR #11. The private research continuity baseline is `de7a88b`. The owner
+requested separate catalogs, more ways to explore the research and removal of
+prerecorded visualizers from studios that already have live geometry.
+
+The private research charter and foundation describe freely accessible learning,
+reproducible signal and geometry tools, and experimental validation. The public
+website already offered an indexed archive, the Tree of Light, an interactive
+map, six laboratories, 93 frequency references and the Research Commons. The
+gap was a way to browse by the kind of question a visitor has and move from an
+entry to a hands-on exercise. The new pages use previously published catalog
+values and public research summaries.
+
+| Area | Visitor capability | Evidence and limits |
+| --- | --- | --- |
+| `catalogs.html` | Open the frequency, symbol or research branch catalog and follow their connections on the knowledge map | Editorial navigation assembles existing published references |
+| `frequencies.html` | Filter, sort and compare two references, share the selection, then open a listening studio | Displays stored frequencies and phases in listed order. The gap between first tones is arithmetic |
+| `symbols.html` | Search Hebrew forms, seal-derived models and symbolic geometry. Compare virtual-membrane fundamentals and the published contrast pitches | Calculations, sonification and symbolic context have different evidence. Display Unicode is a representation of the character |
+| `branches.html` | Filter ten curated research branches by theme and evidence. Open the relevant study, laboratory, Tree or map | Links use public study material and distinguish hypotheses from measured evidence |
+| `labs.html#difference-explorer` | Select two anchors, find all equivalent pairs, and open the corresponding synthesized triad | From nine integer anchors there are 36 unordered pairs and 17 unique positive gaps. Each gap d gives the exact triad d × (31831, 34150, 65981)/31831 Hz. Coprime numerators give recurrence 31831/d seconds for ideal sinusoids |
+| `frequency.html` | Use the live geometry alongside audio and restore the original phase settings | The restoration returns the exact phase array. A browser check compares the original waveform and WAV bytes after an edit and restoration |
+
+The difference explorer is based on the [published π–111 audit](research-library/pi_111_family.md).
+The symbol catalog uses the [π–22 model](research-library/pi22_photonic_sonification.md),
+published geometry summaries and `catalog.json`. An anchor gap can label a
+constructed listening reference. A measured difference-frequency spectral line
+would require experimental evidence. The live studio uses the existing analytic
+signal formula and keeps the prerecorded files in the media archive.
+
+Use `npm ci`, `npm test`, `npm run test:media` and `npm run test:browser` to reproduce
+the checks.
+Physical device playback and connection-dependent Gate of Intention behavior still
+require verification. Experimental calibration and measured validation remain
+research workstreams. The public catalogs link to them as proposals where warranted.
