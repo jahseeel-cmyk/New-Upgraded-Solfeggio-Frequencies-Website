@@ -36,3 +36,7 @@ Eight real HTML pages: Home, Tree, Frequencies, Geometry, Laboratories, Learn, R
 
 ## Public trust information — December 6, 2026
 Public repository verified; multipage production deployment check passed for 5cc95202dd63c65d8004cc41752c12e65cd13e34. About & Trust page covers mission, research evidence, versioned citations, privacy, participation and contact/correction channels. No new claims of accreditation, legal compliance, licenses, medical validation or independent browser testing. Original catalog, database permissions and entrance gate unchanged. Public research access does not guarantee indefinite hosting. Dedicated private support contact and complete rights audit remain open.
+
+
+## Voluntary support
+`support.html` offers optional contributions through the owner-provided Cash App payment link. Every content-page footer includes a discreet labeled link to the support page and Cash App. No on-site payment handling, paywall, claim of nonprofit status or tax deductibility. External payment recipient and transactions have not been independently verified. Original research, gate and community access unchanged.
