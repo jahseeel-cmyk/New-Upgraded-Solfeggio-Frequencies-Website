@@ -657,6 +657,977 @@
         0,
         1.5707963267948966
       ]
+    },
+    {
+      "id": "π-F001",
+      "name": "548 Hz · π-F001",
+      "group": "Original registry",
+      "tones": [
+        548
+      ],
+      "formula": "Reported original candidate; source record not recovered",
+      "theme": "Foundational exploration",
+      "evidence": "Reported candidate; unverified provenance; synthesized",
+      "source": "data/frequencies.json",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "π-F002",
+      "name": "3526 Hz · π-F002",
+      "group": "Original registry",
+      "tones": [
+        3526
+      ],
+      "formula": "Reported original candidate; source record not recovered",
+      "theme": "Foundational exploration",
+      "evidence": "Reported candidate; unverified provenance; synthesized",
+      "source": "data/frequencies.json",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "π-F003",
+      "name": "783.031 Hz · π-F003",
+      "group": "Original registry",
+      "tones": [
+        783.031
+      ],
+      "formula": "Reported original candidate; source record not recovered",
+      "theme": "Foundational exploration",
+      "evidence": "Reported candidate; unverified provenance; synthesized",
+      "source": "data/frequencies.json",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "π-F004",
+      "name": "341.500 Hz · π-F004",
+      "group": "Original registry",
+      "tones": [
+        341.5
+      ],
+      "formula": "Reported original candidate; source record not recovered",
+      "theme": "Foundational exploration",
+      "evidence": "Reported candidate; unverified provenance; synthesized",
+      "source": "data/frequencies.json",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "π-F005",
+      "name": "659.810 Hz · π-F005",
+      "group": "Original registry",
+      "tones": [
+        659.81
+      ],
+      "formula": "Reported original candidate; source record not recovered",
+      "theme": "Foundational exploration",
+      "evidence": "Reported candidate; unverified provenance; synthesized",
+      "source": "data/frequencies.json",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "π-D001",
+      "name": "318.310 Hz · π-D001",
+      "group": "Original registry",
+      "tones": [
+        318.31
+      ],
+      "formula": "659.810 - 341.500",
+      "theme": "Foundational exploration",
+      "evidence": "Calculated difference; synthesis reference",
+      "source": "data/frequencies.json",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph0",
+      "name": "א · Aleph",
+      "group": "Hebrew geometry",
+      "tones": [
+        318.31
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 318.310 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph1",
+      "name": "ב · Bet",
+      "group": "Hebrew geometry",
+      "tones": [
+        295.86
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 177.312 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph2",
+      "name": "ג · Gimel",
+      "group": "Hebrew geometry",
+      "tones": [
+        330.993
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 435.111 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph3",
+      "name": "ד · Dalet",
+      "group": "Hebrew geometry",
+      "tones": [
+        296.725
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 181.501 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph4",
+      "name": "ה · He",
+      "group": "Hebrew geometry",
+      "tones": [
+        295.769
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 176.877 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph5",
+      "name": "ו · Vav",
+      "group": "Hebrew geometry",
+      "tones": [
+        330.993
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 435.111 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph6",
+      "name": "ז · Zayin",
+      "group": "Hebrew geometry",
+      "tones": [
+        324.657
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 372.776 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph7",
+      "name": "ח · Het",
+      "group": "Hebrew geometry",
+      "tones": [
+        293.96
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 168.403 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph8",
+      "name": "ט · Tet",
+      "group": "Hebrew geometry",
+      "tones": [
+        298.578
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 190.768 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph9",
+      "name": "י · Yod",
+      "group": "Hebrew geometry",
+      "tones": [
+        319.873
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 331.030 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph10",
+      "name": "כ · Kaf",
+      "group": "Hebrew geometry",
+      "tones": [
+        300.717
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 201.981 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph11",
+      "name": "ל · Lamed",
+      "group": "Hebrew geometry",
+      "tones": [
+        298.174
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 188.716 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph12",
+      "name": "מ · Mem",
+      "group": "Hebrew geometry",
+      "tones": [
+        306.887
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 237.614 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph13",
+      "name": "נ · Nun",
+      "group": "Hebrew geometry",
+      "tones": [
+        318.587
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 320.534 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph14",
+      "name": "ס · Samekh",
+      "group": "Hebrew geometry",
+      "tones": [
+        297.807
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 186.866 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph15",
+      "name": "ע · Ayin",
+      "group": "Hebrew geometry",
+      "tones": [
+        331.828
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 443.963 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph16",
+      "name": "פ · Pe",
+      "group": "Hebrew geometry",
+      "tones": [
+        297.124
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 183.463 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph17",
+      "name": "צ · Tsadi",
+      "group": "Hebrew geometry",
+      "tones": [
+        296.907
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 182.395 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph18",
+      "name": "ק · Qof",
+      "group": "Hebrew geometry",
+      "tones": [
+        297.97
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 187.686 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph19",
+      "name": "ר · Resh",
+      "group": "Hebrew geometry",
+      "tones": [
+        301.651
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 207.056 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph20",
+      "name": "ש · Shin",
+      "group": "Hebrew geometry",
+      "tones": [
+        292.679
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 162.623 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph21",
+      "name": "ת · Tav",
+      "group": "Hebrew geometry",
+      "tones": [
+        296.84
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 182.064 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph22",
+      "name": "ך · Final Kaf",
+      "group": "Hebrew geometry",
+      "tones": [
+        298.571
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 190.735 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph23",
+      "name": "ם · Final Mem",
+      "group": "Hebrew geometry",
+      "tones": [
+        296.089
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 178.415 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph24",
+      "name": "ן · Final Nun",
+      "group": "Hebrew geometry",
+      "tones": [
+        334.453
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 472.861 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph25",
+      "name": "ף · Final Pe",
+      "group": "Hebrew geometry",
+      "tones": [
+        295.301
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 174.649 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "glyph26",
+      "name": "ץ · Final Tsadi",
+      "group": "Hebrew geometry",
+      "tones": [
+        324.121
+      ],
+      "formula": "Discrete membrane model, calibrated to Aleph 318.310 Hz; contrast pitch 367.875 Hz",
+      "theme": "Letter geometry; not an inherent sacred or material frequency",
+      "evidence": "Calculated model fundamental, rounded source; synthesized",
+      "source": "research/pi22_photonic_sonification/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "lattice0",
+      "name": "Genesis lattice · 1",
+      "group": "Research",
+      "tones": [
+        23.19
+      ],
+      "formula": "23.19 + 0 × 318.31 Hz",
+      "theme": "Additive frequency ladder",
+      "evidence": "Calculated lattice point; synthesized",
+      "source": "research/pi_v13_frequency_lattice/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "lattice1",
+      "name": "Genesis lattice · 2",
+      "group": "Research",
+      "tones": [
+        341.5
+      ],
+      "formula": "23.19 + 1 × 318.31 Hz",
+      "theme": "Additive frequency ladder",
+      "evidence": "Calculated lattice point; synthesized",
+      "source": "research/pi_v13_frequency_lattice/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "lattice2",
+      "name": "Genesis lattice · 3",
+      "group": "Research",
+      "tones": [
+        659.81
+      ],
+      "formula": "23.19 + 2 × 318.31 Hz",
+      "theme": "Additive frequency ladder",
+      "evidence": "Calculated lattice point; synthesized",
+      "source": "research/pi_v13_frequency_lattice/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "lattice3",
+      "name": "Genesis lattice · 4",
+      "group": "Research",
+      "tones": [
+        978.12
+      ],
+      "formula": "23.19 + 3 × 318.31 Hz",
+      "theme": "Additive frequency ladder",
+      "evidence": "Calculated lattice point; synthesized",
+      "source": "research/pi_v13_frequency_lattice/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "lattice4",
+      "name": "Genesis lattice · 5",
+      "group": "Research",
+      "tones": [
+        1296.43
+      ],
+      "formula": "23.19 + 4 × 318.31 Hz",
+      "theme": "Additive frequency ladder",
+      "evidence": "Calculated lattice point; synthesized",
+      "source": "research/pi_v13_frequency_lattice/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "lattice5",
+      "name": "Genesis lattice · 6",
+      "group": "Research",
+      "tones": [
+        1614.74
+      ],
+      "formula": "23.19 + 5 × 318.31 Hz",
+      "theme": "Additive frequency ladder",
+      "evidence": "Calculated lattice point; synthesized",
+      "source": "research/pi_v13_frequency_lattice/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "lattice6",
+      "name": "Genesis lattice · 7",
+      "group": "Research",
+      "tones": [
+        1933.05
+      ],
+      "formula": "23.19 + 6 × 318.31 Hz",
+      "theme": "Additive frequency ladder",
+      "evidence": "Calculated lattice point; synthesized",
+      "source": "research/pi_v13_frequency_lattice/README.md",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "diff21",
+      "name": "π difference · 21 Hz",
+      "group": "Difference lattice",
+      "tones": [
+        21,
+        22.529923659325814,
+        43.52992365932582
+      ],
+      "formula": "Anchor difference × Genesis ratio",
+      "theme": "Frequency differences between original anchors",
+      "evidence": "Calculated proportional triad; synthesized, not a measured mixing product",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "diff102",
+      "name": "π difference · 102 Hz",
+      "group": "Difference lattice",
+      "tones": [
+        102,
+        109.43105777386825,
+        211.43105777386825
+      ],
+      "formula": "Anchor difference × Genesis ratio",
+      "theme": "Frequency differences between original anchors",
+      "evidence": "Calculated proportional triad; synthesized, not a measured mixing product",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "diff132",
+      "name": "π difference · 132 Hz",
+      "group": "Difference lattice",
+      "tones": [
+        132,
+        141.61666300147655,
+        273.6166630014765
+      ],
+      "formula": "Anchor difference × Genesis ratio",
+      "theme": "Frequency differences between original anchors",
+      "evidence": "Calculated proportional triad; synthesized, not a measured mixing product",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "diff213",
+      "name": "π difference · 213 Hz",
+      "group": "Difference lattice",
+      "tones": [
+        213,
+        228.51779711601898,
+        441.517797116019
+      ],
+      "formula": "Anchor difference × Genesis ratio",
+      "theme": "Frequency differences between original anchors",
+      "evidence": "Calculated proportional triad; synthesized, not a measured mixing product",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "diff222",
+      "name": "π difference · 222 Hz",
+      "group": "Difference lattice",
+      "tones": [
+        222,
+        238.17347868430147,
+        460.1734786843015
+      ],
+      "formula": "Anchor difference × Genesis ratio",
+      "theme": "Frequency differences between original anchors",
+      "evidence": "Calculated proportional triad; synthesized, not a measured mixing product",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "diff243",
+      "name": "π difference · 243 Hz",
+      "group": "Difference lattice",
+      "tones": [
+        243,
+        260.70340234362726,
+        503.70340234362726
+      ],
+      "formula": "Anchor difference × Genesis ratio",
+      "theme": "Frequency differences between original anchors",
+      "evidence": "Calculated proportional triad; synthesized, not a measured mixing product",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "diff324",
+      "name": "π difference · 324 Hz",
+      "group": "Difference lattice",
+      "tones": [
+        324,
+        347.6045364581697,
+        671.6045364581697
+      ],
+      "formula": "Anchor difference × Genesis ratio",
+      "theme": "Frequency differences between original anchors",
+      "evidence": "Calculated proportional triad; synthesized, not a measured mixing product",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "diff345",
+      "name": "π difference · 345 Hz",
+      "group": "Difference lattice",
+      "tones": [
+        345,
+        370.1344601174955,
+        715.1344601174956
+      ],
+      "formula": "Anchor difference × Genesis ratio",
+      "theme": "Frequency differences between original anchors",
+      "evidence": "Calculated proportional triad; synthesized, not a measured mixing product",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "diff354",
+      "name": "π difference · 354 Hz",
+      "group": "Difference lattice",
+      "tones": [
+        354,
+        379.790141685778,
+        733.790141685778
+      ],
+      "formula": "Anchor difference × Genesis ratio",
+      "theme": "Frequency differences between original anchors",
+      "evidence": "Calculated proportional triad; synthesized, not a measured mixing product",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "diff435",
+      "name": "π difference · 435 Hz",
+      "group": "Difference lattice",
+      "tones": [
+        435,
+        466.69127580032045,
+        901.6912758003205
+      ],
+      "formula": "Anchor difference × Genesis ratio",
+      "theme": "Frequency differences between original anchors",
+      "evidence": "Calculated proportional triad; synthesized, not a measured mixing product",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "diff456",
+      "name": "π difference · 456 Hz",
+      "group": "Difference lattice",
+      "tones": [
+        456,
+        489.22119945964624,
+        945.2211994596463
+      ],
+      "formula": "Anchor difference × Genesis ratio",
+      "theme": "Frequency differences between original anchors",
+      "evidence": "Calculated proportional triad; synthesized, not a measured mixing product",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "diff465",
+      "name": "π difference · 465 Hz",
+      "group": "Difference lattice",
+      "tones": [
+        465,
+        498.87688102792873,
+        963.8768810279288
+      ],
+      "formula": "Anchor difference × Genesis ratio",
+      "theme": "Frequency differences between original anchors",
+      "evidence": "Calculated proportional triad; synthesized, not a measured mixing product",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "diff546",
+      "name": "π difference · 546 Hz",
+      "group": "Difference lattice",
+      "tones": [
+        546,
+        585.7780151424712,
+        1131.778015142471
+      ],
+      "formula": "Anchor difference × Genesis ratio",
+      "theme": "Frequency differences between original anchors",
+      "evidence": "Calculated proportional triad; synthesized, not a measured mixing product",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "diff567",
+      "name": "π difference · 567 Hz",
+      "group": "Difference lattice",
+      "tones": [
+        567,
+        608.307938801797,
+        1175.307938801797
+      ],
+      "formula": "Anchor difference × Genesis ratio",
+      "theme": "Frequency differences between original anchors",
+      "evidence": "Calculated proportional triad; synthesized, not a measured mixing product",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "diff678",
+      "name": "π difference · 678 Hz",
+      "group": "Difference lattice",
+      "tones": [
+        678,
+        727.3946781439478,
+        1405.3946781439477
+      ],
+      "formula": "Anchor difference × Genesis ratio",
+      "theme": "Frequency differences between original anchors",
+      "evidence": "Calculated proportional triad; synthesized, not a measured mixing product",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "diff789",
+      "name": "π difference · 789 Hz",
+      "group": "Difference lattice",
+      "tones": [
+        789,
+        846.4814174860985,
+        1635.4814174860985
+      ],
+      "formula": "Anchor difference × Genesis ratio",
+      "theme": "Frequency differences between original anchors",
+      "evidence": "Calculated proportional triad; synthesized, not a measured mixing product",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "control27",
+      "name": "Unity · randomized phase comparison",
+      "group": "Controls",
+      "tones": [
+        174,
+        186.6765103201282,
+        360.67651032012816,
+        285,
+        305.76324966227895,
+        590.7632496622789,
+        396,
+        424.8499890044297,
+        820.8499890044296,
+        417,
+        447.3799126637555,
+        864.3799126637554,
+        528,
+        566.4666520059062,
+        1094.466652005906,
+        639,
+        685.553391348057,
+        1324.553391348057,
+        741,
+        794.9844491219252,
+        1535.984449121925,
+        852,
+        914.0711884640759,
+        1766.0711884640757,
+        963,
+        1033.1579278062268,
+        1996.1579278062266
+      ],
+      "formula": "Same 27 frequencies, different phases",
+      "theme": "Phase comparison",
+      "evidence": "Synthetic control",
+      "source": "research/pi_solfeggio_v01/README.md",
+      "phases": [
+        -1.1343584025050024,
+        -0.6459293836828826,
+        -0.34607798695492287,
+        -1.4387950264911054,
+        2.9212682321977246,
+        -1.9329774871114367,
+        -1.902267672455241,
+        -2.7750326986543064,
+        0.5288484165064715,
+        1.4156322465083608,
+        0.7420644689356752,
+        -2.234344887737084,
+        -1.4393598305532713,
+        0.586399415839848,
+        0.8728141067471906,
+        -0.9189093573591651,
+        1.5322987797038419,
+        -0.13614679370051697,
+        -1.343359125201472,
+        -0.00980221863396169,
+        -0.5532698005071874,
+        0.7997954519590262,
+        -2.8848766787964717,
+        0.2741065385554169,
+        0.4031724564336323,
+        -0.10157638698632798,
+        -2.1716564510703313
+      ]
     }
   ],
   "records": [
