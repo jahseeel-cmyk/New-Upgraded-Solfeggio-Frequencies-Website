@@ -1628,6 +1628,82 @@
         -0.10157638698632798,
         -2.1716564510703313
       ]
+    },
+    {
+      "id": "aurea-native",
+      "name": "Aurea · Native",
+      "tones": [
+        331.22607819599796,
+        535.9350524814552,
+        867.1611306774532
+      ],
+      "formula": "1:φ:φ²; native interpolation",
+      "source": "docs/PI_HARMONIC_ALCHEMY_2026-12-06.md",
+      "group": "Arbor Lucis",
+      "theme": "Mathematical transformation and environmental discernment",
+      "evidence": "Calculated; local synthesized reference, not archived audio or physical validation",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "aurea-norm",
+      "name": "Aurea · Equilibrium",
+      "tones": [
+        249.76770353509335,
+        404.1326336117883,
+        653.9003371468817
+      ],
+      "formula": "1:φ:φ²; fixed Genesis norm",
+      "source": "docs/PI_HARMONIC_ALCHEMY_2026-12-06.md",
+      "group": "Arbor Lucis",
+      "theme": "Mathematical transformation and environmental discernment",
+      "evidence": "Calculated; local synthesized reference, not archived audio or physical validation",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "aurea-sum",
+      "name": "Aurea · Foundation",
+      "tones": [
+        252.02499388293185,
+        407.7850061170681,
+        659.81
+      ],
+      "formula": "1:φ:φ²; fixed sum frequency",
+      "source": "docs/PI_HARMONIC_ALCHEMY_2026-12-06.md",
+      "group": "Arbor Lucis",
+      "theme": "Mathematical transformation and environmental discernment",
+      "evidence": "Calculated; local synthesized reference, not archived audio or physical validation",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "speculum",
+      "name": "Speculum · Mirror of Light",
+      "tones": [
+        383.2228212732511,
+        655.0817457662413,
+        1038.3045670394924
+      ],
+      "formula": "s × (1.17,2,3.17), s=1029/π",
+      "source": "docs/PI_SPECULUM_LUCIS_2026-12-06.md",
+      "group": "Arbor Lucis",
+      "theme": "Mathematical transformation and environmental discernment",
+      "evidence": "Calculated; local synthesized reference, not archived audio or physical validation",
+      "phases": [
+        0,
+        0,
+        0
+      ]
     }
   ],
   "records": [
@@ -2130,6 +2206,61 @@
       "path": "research/vesica_heart_v51/README.md",
       "title": "vesica heart v51",
       "local": "research-library/vesica_heart_v51.md"
+    },
+    {
+      "path": "docs/ARBOR_LUCIS_2026-12-06.md",
+      "title": "Arbor Lucis — Research architecture",
+      "local": "research-library/arbor-lucis.md#gate-1"
+    },
+    {
+      "path": "docs/PI13_CYCLE_INTELLIGENCE_2026-12-06.md",
+      "title": "π–13 Cycle Intelligence — Consistency & reflection",
+      "local": "research-library/arbor-lucis.md#gate-2"
+    },
+    {
+      "path": "docs/PI231_GATES_2026-12-06.md",
+      "title": "π–231 Gates of Formation — Pairwise path operators",
+      "local": "research-library/arbor-lucis.md#gate-3"
+    },
+    {
+      "path": "docs/PI_HARMONIC_ALCHEMY_2026-12-06.md",
+      "title": "π–Harmonic Alchemy — Closure-plane transformations",
+      "local": "research-library/arbor-lucis.md#gate-4"
+    },
+    {
+      "path": "docs/PI_LIVING_HARMONICS_2026-12-06.md",
+      "title": "π–Living Harmonics — Continuous audio",
+      "local": "research-library/arbor-lucis.md#gate-5"
+    },
+    {
+      "path": "docs/PI_LIVING_GEOMETRY_2026-12-06.md",
+      "title": "π–Living Geometry — Cayley cubic & torus",
+      "local": "research-library/arbor-lucis.md#gate-6"
+    },
+    {
+      "path": "docs/PI_MORPHOGENESIS_2026-12-06.md",
+      "title": "π–Morphogenesis — Inverse phase design",
+      "local": "research-library/arbor-lucis.md#gate-7"
+    },
+    {
+      "path": "docs/PI_FLOS_LUCIS_2026-12-06.md",
+      "title": "π–Flos Lucis — Sixfold spatial formation",
+      "local": "research-library/arbor-lucis.md#gate-8"
+    },
+    {
+      "path": "docs/PI_LUX_IN_MATERIA_2026-12-06.md",
+      "title": "π–Lux in Materia — Environmental calibration",
+      "local": "research-library/arbor-lucis.md#gate-9"
+    },
+    {
+      "path": "docs/PI_SPECULUM_LUCIS_2026-12-06.md",
+      "title": "π–Speculum Lucis — Echo geometry & ambiguity",
+      "local": "research-library/arbor-lucis.md#gate-10"
+    },
+    {
+      "path": "research/oculus.py",
+      "title": "π–Oculus Lucis — robust echo geometry",
+      "local": "research-library/arbor-lucis.md#gate-11"
     }
   ],
   "chapters": [
@@ -2172,6 +2303,11 @@
       "Experiment responsibly",
       "Record raw signals, fixed gain, apparatus geometry, temperature, repeated controls and uncertainty. Compare measured spectra with calculated predictions. No therapeutic benefits or physical resonance of a person are established by this project. Use comfortable sound levels; stop if uncomfortable.",
       "Contribute reproducible data and methods, not unsupported claims."
+    ],
+    [
+      "Arbor Lucis — navigate the research network",
+      "Ten domains and 22 paths organize eleven research gates, from cycle algebra to phase geometry and acoustic inversion. Evidence classes distinguish mathematical proofs, numerical simulation, digital synthesis and proposed research.",
+      "Open the Tree of Light above; select a node, path or gate."
     ]
   ]
 }
