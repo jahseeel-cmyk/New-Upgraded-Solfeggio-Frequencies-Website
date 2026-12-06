@@ -1,0 +1,53 @@
+name: Import original Genesis campaign visualizers
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import-genesis-visualizers.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Retrieve and validate the nine owner-provided campaign originals
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib, subprocess, tempfile
+          from urllib.parse import urlparse
+          manifest=json.loads(pathlib.Path("media/visualizers.json").read_text())
+          missing=[]
+          for track, entry in manifest.items():
+              assert track in ("g174","g285","g396","g417","g528","g639","g741","g852","g963")
+              url=entry["external"]
+              assert urlparse(url).scheme=="https" and urlparse(url).hostname=="static.metricool.com"
+              target=pathlib.Path("media")/(track+".mp4")
+              if target.exists() and hashlib.sha256(target.read_bytes()).hexdigest()==entry["sha256"]:
+                  print(track, "already verified")
+                  continue
+              with tempfile.TemporaryDirectory() as directory:
+                  temp=pathlib.Path(directory)/"clip.mp4"
+                  result=subprocess.run(["curl","--fail","--silent","--show-error","--location","--proto","=https","--proto-redir","=https","--max-time","30","--max-filesize","10000000","--output",str(temp),url])
+                  if result.returncode or not temp.exists() or hashlib.sha256(temp.read_bytes()).hexdigest()!=entry["sha256"]:
+                      print(track, "unavailable or differs from uploaded original; skipped")
+                      missing.append(track)
+                      continue
+                  target.write_bytes(temp.read_bytes())
+                  print(track, "verified and imported")
+          if missing:
+              print("::warning::Exact uploaded bytes unavailable for: "+", ".join(missing))
+          PY
+      - name: Commit only verified video files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for id in g174 g285 g396 g417 g528 g639 g741 g852 g963; do
+            if test -f "media/$id.mp4"; then git add "media/$id.mp4"; fi
+          done
+          if git diff --cached --quiet; then echo "No verified new clips to publish"; else
+            git commit -m "Add checksum-verified original Genesis campaign videos"
+            git push origin HEAD:main
+          fi
