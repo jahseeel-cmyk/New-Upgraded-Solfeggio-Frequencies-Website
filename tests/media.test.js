@@ -18,14 +18,13 @@ test('all nine replacement MP4s match the preserved Git blobs and byte counts', 
   }
 });
 
-test('studio media associations preserve local cache-versioned replacements', () => {
-  const source = read('atlas.js').toString();
-  const embedded = source.match(/const media=(\{[^\n]+\});/);
-  assert.ok(embedded, 'studio media manifest');
-  assert.deepEqual(JSON.parse(embedded[1]), manifest);
-  assert.match(source, /m\.path\+"\?v="\+m\.gitBlob\.slice\(0,12\)/);
-  assert.match(source, /dl\.download=x\.id\+"\.mp4"/);
-  assert.doesNotMatch(source, /static\.metricool\.com/);
+test('studios use live geometry and WAV playback without loading archived recordings', () => {
+  const studio = read('frequency.html').toString();
+  assert.match(studio, /<canvas id="orbit"/);
+  assert.match(studio, /<audio id="nativeAudio"/);
+  for (const path of ['frequency.html', 'atlas.js']) {
+    assert.doesNotMatch(read(path).toString(), /<video\b|\.mp4\b|trackVideo|videoPanel|static\.metricool\.com/i, path);
+  }
 });
 
 test('media workflow validates without restoring or publishing campaign files', () => {

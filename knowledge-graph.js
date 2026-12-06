@@ -6,7 +6,7 @@ if(!data||!tree||!notes)return;
 const nodes=new Map(),adj=new Map(),edges=[];
 const add=(id,label,type,url,description)=>{if(nodes.has(id))throw Error("Duplicate graph ID: "+id);nodes.set(id,{id,label,type,url,description});adj.set(id,[]);};
 const link=(a,b,reason)=>{if(a===b||!nodes.has(a)||!nodes.has(b))return;const key=[a,b].sort().join("\u0000")+"\u0000"+reason;if(seen.has(key))return;seen.add(key);edges.push({a,b,reason});adj.get(a).push({id:b,reason});adj.get(b).push({id:a,reason});},seen=new Set();
-const pageDefs=[["home","Genesis","/","Project directory"],["tree","Tree of Light","/tree.html","Ten connected research domains"],["frequencies","Frequency library","/frequencies.html#library","All frequency references"],["geometry","Geometry","/geometry.html","Flower and lens geometry"],["labs","Laboratories","/labs.html","Interactive mathematical models"],["learn","Learn","/learn.html","Guided chapters"],["research","Research archive","/research.html","Indexed records; some original sources require access"],["community","Community","/community.html","Independent contributions and discussions"],["about","About & Trust","/about.html","Mission, privacy and standards"],["support","Support Genesis","/support.html","Optional contributions"]];
+const pageDefs=[["home","Genesis","/","Project directory"],["catalogs","Catalogs","/catalogs.html","Browse frequencies, symbols and research branches"],["symbols","Symbol catalog","/symbols.html","Hebrew forms, seal models and symbolic geometry"],["branches","Research branch catalog","/branches.html","Browse the themes that connect studies, tools and evidence"],["tree","Tree of Light","/tree.html","Ten connected research domains"],["frequencies","Frequency library","/frequencies.html#library","All frequency references"],["geometry","Geometry","/geometry.html","Flower and lens geometry"],["labs","Laboratories","/labs.html","Interactive mathematical models"],["learn","Learn","/learn.html","Guided chapters"],["research","Research archive","/research.html","Indexed records; some original sources require access"],["community","Community","/community.html","Independent contributions and discussions"],["about","About & Trust","/about.html","Mission, privacy and standards"],["support","Support Genesis","/support.html","Optional contributions"]];
 for(const [id,label,url,description] of pageDefs)add("page:"+id,label,"Page",url,description);
 for(const [id] of pageDefs.slice(1))link("page:home","page:"+id,"Site area");
 const types=[...new Set(data.entries.map(x=>x.group))];
@@ -18,11 +18,17 @@ tree.edges.forEach((e,i)=>{const id="path-"+(i+1);add(id,"Path "+(i+1)+" · "+tr
 for(const g of tree.gates){add("gate-"+g[0],g[1],"Gate","/tree.html#arbor-gate-"+g[0],g[2]+" · "+g[3]+". "+g[4]);nodes.get("gate-"+g[0]).search=g[5];link("page:tree","gate-"+g[0],"Research gate");link("gate-"+g[0],"record:"+g[6],"Documented source");if(g[0]>1)link("gate-"+g[0],"gate-"+(g[0]-1),"Research progression");}
 const labs=[["pairs","231 path pairs","Commuting and noncommuting path operators"],["morph","Harmonic Alchemy","Closure-plane scaling and interpolation"],["phase","Living Geometry","Relative phase and Cayley projection"],["spatial","Flos Lucis","Simulated six-source squared-pressure field"],["echo","Speculum","Ideal echo ambiguity"],["oculus","Oculus","Mirror ambiguity and receiver geometry"]];
 for(const [id,label,desc] of labs){add("lab:"+id,label,"Laboratory","/labs.html#arbor-"+id,desc);link("page:labs","lab:"+id,"Interactive instrument")}
+add("lab:difference-explorer","111 Hz difference explorer","Laboratory","/labs.html#difference-explorer","Compare anchor gaps and proportional triads");
+link("page:labs","lab:difference-explorer","Interactive instrument");
 for(const g of tree.gates)if(g[7])link("gate-"+g[0],"lab:"+g[7],"Model demonstration");
 data.chapters.forEach((x,i)=>{add("chapter:"+(i+1),x[0],"Lesson","/learn.html?chapter="+(i+1),x[1]);link("page:learn","chapter:"+(i+1),"Learning chapter")});
 tree.nodes.forEach((x,i)=>{for(const g of x[9])link("domain-"+(i+1),"gate-"+g,"Domain research");for(const id of x[8])link("domain-"+(i+1),"frequency:"+id,"Original Tree frequency reference")});
 for(const x of data.entries){const id="frequency:"+x.id,n=notes[x.id];if(!n)continue;for(const i of n.domains)link(id,"domain-"+i,"Editorial topic alignment");for(const r of n.related)link(id,"frequency:"+r,"Related construction or comparison");link(id,"record:"+x.source,"Catalog provenance");if(!nodes.has("record:"+x.source))link(id,"page:research","Original provenance not indexed");}
 const bind=(a,bs,why)=>bs.forEach(b=>link(a,b,why));
+bind("page:catalogs",["page:frequencies","page:symbols","page:branches"],"Catalog");
+bind("page:symbols",["page:geometry","page:tree","chapter:7","family:Hebrew geometry"],"Symbolic context");
+bind("page:branches",["page:research","page:tree","page:labs","lab:difference-explorer"],"Research guide");
+bind("lab:difference-explorer",["frequency:pi111","frequency:g174","frequency:g285"],"Numerical comparison");
 bind("page:geometry",["domain-3","domain-10","lab:phase","frequency:heart3","chapter:2","chapter:3"],"Geometry topic");
 bind("chapter:1",["frequency:genesis","domain-2"],"Learning reference");
 bind("chapter:2",["frequency:heart3","frequency:heart4"],"Learning reference");

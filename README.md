@@ -1,8 +1,10 @@
 # GENESIS / π — The harmonic atlas
 
-Current development instructions and release hold: [AGENTS.md](AGENTS.md) and
-[DEVELOPMENT.md](DEVELOPMENT.md). Historical release notes below retain their
-original dates and limitations; the current catalog contains 93 references.
+Start at [the catalog directory](catalogs.html) to browse frequencies, symbols,
+and research branches. [AGENTS.md](AGENTS.md) records development instructions,
+and [DEVELOPMENT.md](DEVELOPMENT.md) tracks releases and verification. Historical
+release notes below retain their dates and limitations. The frequency catalog
+contains 93 references.
 
 Release candidate for the existing Genesis site. Open index.html in a modern browser or serve the repository root as a static website. No external libraries, build step or account required. Audio is newly synthesized from the catalog, not the original archived bytes.
 

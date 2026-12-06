@@ -1,7 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 const { entries } = JSON.parse(readFileSync(new URL('../../catalog.json', import.meta.url), 'utf8'));
-const videos = ['g174', 'g285', 'g396', 'g417', 'g528', 'g639', 'g741', 'g852', 'g963'];
 
 async function studio(page, id = 'g528') {
   await page.goto(`/frequency.html?track=${id}`);
@@ -17,6 +16,10 @@ async function modelTime(page) {
 for (const entry of entries) {
   test(`studio route ${entry.id}`, async ({ page }) => {
     const errors = [];
+    const recordedVideos = [];
+    page.on('request', request => {
+      if (/\.mp4$/i.test(new URL(request.url()).pathname)) recordedVideos.push(request.url());
+    });
     page.on('pageerror', e => errors.push(e.message));
     await studio(page, entry.id);
     await expect(page.locator('#detailTitle')).toHaveText(entry.name);
@@ -27,6 +30,8 @@ for (const entry of entries) {
     expect(await page.locator('#wave').evaluate(c => c.getContext('2d').getImageData(0, 0, c.width, c.height).data.some(v => v !== 0))).toBe(true);
     expect(await page.locator('#orbit').evaluate(c => c.getContext('2d').getImageData(0, 0, c.width, c.height).data.some(v => v !== 0))).toBe(true);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await expect(page.locator('video')).toHaveCount(0);
+    expect(recordedVideos).toEqual([]);
     expect(errors).toEqual([]);
   });
 }
@@ -98,39 +103,30 @@ test('slow preview pauses, resumes and changes one common speed continuously', a
   expect(afterSpeed - beforeSpeed).toBeLessThan(.01);
 });
 
-for (const id of videos) {
-  test(`replacement video ${id} plays, moves and downloads`, async ({ page, request }) => {
-    await studio(page, id);
-    const video = page.locator('#trackVideo');
-    await expect(video).toHaveAttribute('src', new RegExp(`^/media/${id}\\.mp4\\?v=[a-f0-9]{12}$`));
-    await expect(video).toHaveAttribute('playsinline', '');
-    // Approach the player and request playback; preload=metadata need not decode a frame.
-    await video.scrollIntoViewIfNeeded();
-    await video.evaluate(v => v.play());
-    await expect.poll(() => video.evaluate(v => v.readyState)).toBeGreaterThanOrEqual(2);
-    expect(await video.evaluate(v => v.duration)).toBeCloseTo(20, 1);
-    expect(await video.evaluate(v => v.canPlayType('video/mp4; codecs="avc1.640028, mp4a.40.2"'))).not.toBe('');
-    await video.evaluate(v => v.play());
-    await expect.poll(() => video.evaluate(v => v.currentTime)).toBeGreaterThan(.15);
-    const frame = () => video.evaluate(v => { const c = document.createElement('canvas'); c.width = 120; c.height = 120; c.getContext('2d').drawImage(v, 0, 0, 120, 120); return c.toDataURL(); });
-    const first = await frame();
-    await expect.poll(frame).not.toBe(first);
-    await page.locator('#play').click();
-    await expect.poll(() => video.evaluate(v => v.paused)).toBe(true);
-    await video.evaluate(v => v.play());
-    await expect.poll(() => page.locator('#nativeAudio').evaluate(a => a.paused)).toBe(true);
-    const url = await page.locator('#videoDownload').getAttribute('href');
-    const response = await request.get(url, { headers: { Range: 'bytes=0-1023' } });
-    expect(response.status()).toBe(206);
-    expect((await response.body()).length).toBe(1024);
-    expect(response.headers()['content-range']).toMatch(/^bytes 0-1023\//);
-    const pending = page.waitForEvent('download');
-    await page.locator('#videoDownload').click();
-    const download = await pending;
-    expect(download.suggestedFilename()).toBe(`${id}.mp4`);
-    expect(readFileSync(await download.path()).length).toBeGreaterThan(1_000_000);
+test('restoring the catalog phase restores the original trace and audio', async ({ page }) => {
+  await studio(page, 'controlphase');
+  const waveform = () => page.locator('#wave').evaluate(c => c.toDataURL());
+  const hashWav = () => page.locator('#nativeAudio').evaluate(async audio => {
+    const bytes = await (await fetch(audio.src)).arrayBuffer();
+    return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', bytes)));
   });
-}
+  const originalWave = await waveform();
+  const originalWav = await hashWav();
+  const initialPhase = entries.find(e => e.id === 'controlphase').phases[2];
+  const phaseCell = page.locator('#frequencyNotes table tbody tr').nth(2).locator('td').nth(2);
+  await expect(phaseCell).toHaveText(String(initialPhase));
+  await page.locator('#phase').evaluate(input => {
+    input.value = '-30';
+    input.dispatchEvent(new Event('input', {bubbles: true}));
+  });
+  await expect(page.locator('#closure')).toContainText('-30°');
+  expect(await waveform()).not.toBe(originalWave);
+  await page.locator('#phaseReset').click();
+  await expect(page.locator('#closure')).toContainText('90.0°');
+  await expect(phaseCell).toHaveText(String(initialPhase));
+  expect(await waveform()).toBe(originalWave);
+  expect(await hashWav()).toEqual(originalWav);
+});
 
 test('connected map and library links retain the selected frequency', async ({ page, isMobile }) => {
   await studio(page);

@@ -6,6 +6,7 @@ on:
       - 'media/**'
       - 'catalog.json'
       - 'atlas.js'
+      - 'frequency.html'
       - 'scripts/verify-visualizers.py'
       - 'tests/media.test.js'
       - '.github/workflows/*visualizers.yml'
@@ -25,5 +26,5 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - name: Verify replacement identity, decoding, motion and soundtrack
         run: python3 scripts/verify-visualizers.py
-      - name: Verify browser associations and preservation policy
+      - name: Verify archive identity and live-only studio policy
         run: node --test tests/media.test.js

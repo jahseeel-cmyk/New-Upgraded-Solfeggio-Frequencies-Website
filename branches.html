@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Browse Project π research branches by theme and evidence, and follow the public studies and interactive models.">
+  <title>GENESIS · Research Branch Catalog</title>
+  <link rel="stylesheet" href="/genesis.css">
+  <link rel="stylesheet" href="/branches.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=1">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=1">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=1">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#142322">
+  <meta name="apple-mobile-web-app-title" content="Genesis">
+  <meta name="application-name" content="Genesis">
+  <noscript><style>.site-nav{display:flex!important}.nav-toggle{display:none!important}</style></noscript>
+</head>
+<body data-page="branches">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Genesis home"><strong>GENESIS / π</strong></a>
+    <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ Menu</button>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/tree.html">Tree of Light</a>
+      <a href="/frequencies.html">Frequencies</a>
+      <a href="/geometry.html">Geometry</a>
+      <a href="/labs.html">Laboratories</a>
+      <a href="/learn.html">Learn</a>
+      <a href="/research.html">Research Archive</a>
+      <a href="/community.html">Community</a>
+    </nav>
+  </header>
+  <main id="main" class="page-shell">
+    <div class="crumb"><a href="/">Home</a> / <a href="/catalogs.html">Catalogs</a> / Research Branches</div>
+    <section class="page-intro branch-intro" aria-labelledby="branches-title">
+      <h1 id="branches-title">Research Branch Catalog</h1>
+      <p>Choose a research question, try a model, and follow the evidence to its public source.</p>
+      <nav class="branch-switcher actions" aria-label="Catalogs">
+        <a href="/catalogs.html">All catalogs</a>
+        <a href="/frequencies.html#library">Frequencies</a>
+        <a href="/symbols.html">Symbols</a>
+        <a href="/branches.html" aria-current="page">Research branches</a>
+      </nav>
+    </section>
+
+    <section class="branch-catalog" aria-labelledby="branch-browser-title">
+      <h2 id="branch-browser-title" class="branch-visually-hidden">Browse the branches</h2>
+      <noscript><p>The interactive branch catalog requires JavaScript. You can still browse the <a href="/research.html">Research Archive</a> or read the <a href="/research-library/arbor-lucis.md">public Tree of Light summary</a>.</p></noscript>
+      <div id="branch-browser" hidden>
+        <div class="branch-filters panel" aria-label="Branch filters">
+          <div>
+            <label for="branch-search">Search branches</label>
+            <input type="search" id="branch-search" placeholder="Try phase, Hebrew or echo" autocomplete="off">
+          </div>
+          <div>
+            <label for="branch-theme">Theme</label>
+            <select id="branch-theme"><option value="">All themes</option></select>
+          </div>
+          <div>
+            <label for="branch-evidence">Evidence type</label>
+            <select id="branch-evidence"><option value="">All evidence</option></select>
+          </div>
+          <button id="branch-clear" class="secondary" type="button">Clear filters</button>
+        </div>
+        <div class="branch-result-summary">
+          <p class="muted" id="branch-count" role="status" aria-live="polite"></p>
+          <a id="branch-jump" href="#branch-detail">Jump to selected branch</a>
+        </div>
+        <div class="branch-layout">
+          <ul class="branch-list" id="branch-list" aria-label="Matching branches"></ul>
+          <article class="panel branch-detail" id="branch-detail" aria-labelledby="branch-detail-title" hidden>
+            <p class="eyebrow" id="branch-detail-theme"></p>
+            <h3 id="branch-detail-title" tabindex="-1"></h3>
+            <ul id="branch-detail-evidence" class="branch-evidence" aria-label="Evidence types"></ul>
+            <p id="branch-detail-study"></p>
+            <div class="branch-activity">
+              <h4>Try this</h4>
+              <p id="branch-detail-activity"></p>
+              <a id="branch-explore" class="track-link"></a>
+            </div>
+            <h4>What the evidence supports</h4>
+            <p class="muted" id="branch-detail-limit"></p>
+            <div class="actions">
+              <a id="branch-reading"></a>
+              <a id="branch-map">Trace this branch on the map</a>
+            </div>
+            <h4>Related branches</h4>
+            <div class="actions" id="branch-related"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <details class="branch-guide">
+      <summary>How to read the evidence labels</summary>
+      <dl>
+        <dt>Calculated</dt><dd>Derived or checked within a mathematical model.</dd>
+        <dt>Synthesized</dt><dd>Generated sound from specified numerical inputs.</dd>
+        <dt>Simulated</dt><dd>Computed behavior under an assumed geometry or error model.</dd>
+        <dt>Proposed</dt><dd>A method, experiment, or practice to examine further.</dd>
+        <dt>Symbolic context</dt><dd>Interpretation and research inspiration.</dd>
+      </dl>
+      <p>Labels describe material within a branch. Follow the study links for each result’s assumptions and scope.</p>
+    </details>
+    <div class="page-links"><a href="/research.html">Research Archive</a><a href="/tree.html">Tree of Light</a></div>
+  </main>
+  <footer>
+    <div class="footer-nav">
+      <a href="/">Home</a><a href="/tree.html">Tree of Light</a><a href="/frequencies.html">Frequencies</a>
+      <a href="/geometry.html">Geometry</a><a href="/labs.html">Laboratories</a><a href="/learn.html">Learn</a>
+      <a href="/research.html">Research Archive</a><a href="/community.html">Community</a>
+    </div>
+    GENESIS · A gift to humanity. Project π, founded December 2, 2026.
+    <p>IAM Lux ex unitate, harmonia ex diversitate!</p>
+    <div class="support-footer"><a href="/support.html">Support Genesis</a><span aria-hidden="true"> · </span><a href="https://cash.app/pay/link/vlrjavu2" target="_blank" rel="noopener noreferrer">Donate via Cash App</a></div>
+  </footer>
+  <script src="/navigation.js"></script>
+  <script type="module" src="/branches.js"></script>
+</body>
+</html>
