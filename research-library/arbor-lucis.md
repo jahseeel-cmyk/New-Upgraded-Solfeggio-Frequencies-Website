@@ -115,13 +115,20 @@ Internal provenance path (original research repository may require access): `doc
 <a id="gate-11"></a>
 ## 11. π–Oculus Lucis
 
-**Proposed** — Multi-boundary spatial perception
+**Calculated / simulated** — Multi-boundary echo geometry
 
-Next research gate: multilateration, multiple reflectors, calibrated broadband reference and uncertainty-aware reconstruction. No results yet.
+For an ideal planar reflector with source at origin, its image source is q=2dn, where d is distance and n is the unit normal. At receiver rᵢ, isolated echo length is Lᵢ=||q−rᵢ||. Recover q from multiple known receiver positions, then d=||q||/2. Collinear receivers cannot distinguish mirror positions across their line.
 
-Formula: H(θ)w≈y; validate on held-out measurements
+300 simulated environments, two perpendicular walls, 600 wall cases, 2400 estimates (two noise scenarios × two estimators). Five receiver positions in metres: (−0.4,0),(0,0),(0.4,0),(0,0.45),(0,−0.45). Distance uniform 0.7–2.5m, orientation uniform, range noise SD 3mm. Outlier scenario adds one signed 30–120mm range error. Known echo associations, isolated absolute time-of-flight ranges, no unknown clock offset. Ordinary nonlinear least squares versus leave-one-out least-trimmed residual fitting.
 
+| Scenario | Estimator | Median wall error | Median angle error | Joint success (≤20mm, ≤2°) |
+|---|---|---:|---:|---:|
+| Clean | Ordinary | 0.465mm | 0.187° | 100% |
+| Clean | Trimmed | 0.640mm | 0.247° | 100% |
+| Outlier | Ordinary | 7.691mm | 2.480° | 44.17% |
+| Outlier | Trimmed | 0.528mm | 0.218° | 98% |
 
+Outlier trimmed 95th percentile errors: 1.652mm and 0.833°. These figures are synthetic, conditional on known echo associations and calibrated range measurements. Not a validation of narrowband triad ranging, 3D imaging, material identification or physical effects. Clean data favors ordinary fitting. [Executable Python benchmark](oculus.py).
 
 ## Domains
 
