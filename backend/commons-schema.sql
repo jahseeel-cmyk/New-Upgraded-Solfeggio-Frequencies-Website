@@ -38,7 +38,7 @@ grant insert(display_name,kind,source_ref,archive_revision_id,title,body,evidenc
 create policy archive_public_read on public.genesis_archive_revisions for select to anon,authenticated using(true);
 create policy contributions_public_read on public.genesis_contributions for select to anon,authenticated using(status='published');
 create policy contributions_own_read on public.genesis_contributions for select to authenticated using(author_id=(select auth.uid()));
-create policy contributions_own_insert on public.genesis_contributions for insert to authenticated with check(author_id=(select auth.uid()) and status='pending' and coalesce((select (auth.jwt()->>'is_anonymous')::boolean),false)=false and (parent_id is null or exists (select 1 from public.genesis_contributions parent where parent.id=genesis_contributions.parent_id and parent.status='published' and parent.parent_id is null)));
+create policy contributions_own_insert on public.genesis_contributions for insert to authenticated with check(author_id=(select auth.uid()) and status='pending' and coalesce((select (auth.jwt()->>'is_anonymous')::boolean),false)=false);
 -- No community UPDATE/DELETE access. Corrections are new contributions.
 grant all on public.genesis_archive_revisions,public.genesis_contributions to service_role;
 create table public.genesis_reports (
@@ -60,4 +60,14 @@ create policy reports_own_insert on public.genesis_reports for insert to authent
 -- Owner-only archive revision creation and moderation via trusted admin.
 -- Do not expose service-role or secret keys. Before launch, verify parent visibility,
 -- sign-in/email settings, quotas/anti-abuse, ownership, moderation, RLS, and deletion requests.
+create function public.genesis_check_reply_parent() returns trigger language plpgsql security invoker set search_path=pg_catalog,public as $
+begin
+ if new.parent_id is not null and not exists(select 1 from public.genesis_contributions p where p.id=new.parent_id and p.status='published' and p.parent_id is null) then
+  raise exception 'Replies require a published top-level contribution' using errcode='42501';
+ end if;
+ return new;
+end;
+$;
+revoke all on function public.genesis_check_reply_parent() from public,anon,authenticated;
+create trigger genesis_reply_parent_check before insert on public.genesis_contributions for each row execute function public.genesis_check_reply_parent();
 commit;
