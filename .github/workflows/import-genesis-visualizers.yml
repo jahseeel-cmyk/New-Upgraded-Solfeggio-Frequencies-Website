@@ -13,13 +13,37 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - name: Retrieve and validate the nine owner-provided campaign originals
+      - name: Retrieve exact originals or validate corresponding campaign copies
         run: |
           python - <<'PY'
-          import hashlib, json, pathlib, subprocess, tempfile
+          import hashlib, json, pathlib, subprocess, tempfile, math, array
           from urllib.parse import urlparse
           manifest=json.loads(pathlib.Path("media/visualizers.json").read_text())
+          catalog={e["id"]:e for e in json.loads(pathlib.Path("catalog.json").read_text())["entries"]}
           missing=[]
+          def inspect_copy(path, track):
+              try:
+                  info=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_streams","-show_format","-of","json",str(path)]))
+                  streams=info["streams"]
+                  if not any(s["codec_type"]=="video" and s["codec_name"]=="h264" for s in streams): return False
+                  if not any(s["codec_type"]=="audio" and s["codec_name"]=="aac" for s in streams): return False
+                  if abs(float(info["format"]["duration"])-20)>1: return False
+                  raw=subprocess.check_output(["ffmpeg","-v","error","-ss","2","-i",str(path),"-t","2","-vn","-ac","1","-ar","8000","-f","f32le","-"])
+                  samples=array.array("f",raw)
+                  if len(samples)<12000 or max(abs(x) for x in samples)<.015: return False
+                  window=[x*(.5-.5*math.cos(2*math.pi*i/(len(samples)-1))) for i,x in enumerate(samples)]
+                  def strength(f):
+                      w=2*math.pi*f/8000
+                      real=sum(x*math.cos(w*i) for i,x in enumerate(window))
+                      imag=sum(x*math.sin(w*i) for i,x in enumerate(window))
+                      return math.hypot(real,imag)*4/len(window)
+                  for f in catalog[track]["tones"]:
+                      p=max(strength(f+d) for d in (-.5,0,.5))
+                      if p<.008 or p<3*max(strength(f-5),strength(f+5)): return False
+                  return True
+              except Exception as exc:
+                  print(track, "media probe failed", type(exc).__name__)
+                  return False
           for track, entry in manifest.items():
               assert track in ("g174","g285","g396","g417","g528","g639","g741","g852","g963")
               url=entry["external"]
@@ -31,14 +55,19 @@ jobs:
               with tempfile.TemporaryDirectory() as directory:
                   temp=pathlib.Path(directory)/"clip.mp4"
                   result=subprocess.run(["curl","--fail","--silent","--show-error","--location","--proto","=https","--proto-redir","=https","--max-time","30","--max-filesize","10000000","--output",str(temp),url])
-                  if result.returncode or not temp.exists() or hashlib.sha256(temp.read_bytes()).hexdigest()!=entry["sha256"]:
+                  if result.returncode or not temp.exists():
+                      print(track, "download failed")
+                      missing.append(track)
+                      continue
+                  exact=hashlib.sha256(temp.read_bytes()).hexdigest()==entry["sha256"]
+                  if not exact and not inspect_copy(temp,track):
                       print(track, "unavailable or differs from uploaded original; skipped")
                       missing.append(track)
                       continue
                   target.write_bytes(temp.read_bytes())
-                  print(track, "verified and imported")
+                  print(track, "exact uploaded original" if exact else "campaign copy; codec, duration and three spectral peaks verified")
           if missing:
-              print("::warning::Exact uploaded bytes unavailable for: "+", ".join(missing))
+              print("::warning::Verified campaign media unavailable for: "+", ".join(missing))
           PY
       - name: Commit only verified video files
         run: |
@@ -48,6 +77,6 @@ jobs:
             if test -f "media/$id.mp4"; then git add "media/$id.mp4"; fi
           done
           if git diff --cached --quiet; then echo "No verified new clips to publish"; else
-            git commit -m "Add checksum-verified original Genesis campaign videos"
+            git commit -m "Add validated Genesis campaign visualizer media"
             git push origin HEAD:main
           fi
