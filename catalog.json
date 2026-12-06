@@ -1,0 +1,1206 @@
+{
+  "entries": [
+    {
+      "id": "genesis",
+      "name": "Original Genesis",
+      "group": "Genesis",
+      "tones": [
+        318.31,
+        341.5,
+        659.81
+      ],
+      "formula": "318.310 + 341.500 = 659.810",
+      "theme": "Unity through proportion",
+      "evidence": "Calculated closure; synthesized reference",
+      "source": "research/genesis.py",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "g174",
+      "name": "174 · Foundation",
+      "group": "Genesis",
+      "tones": [
+        174,
+        186.6765103201282,
+        360.67651032012816
+      ],
+      "formula": "s × (1, 34150/31831, 65981/31831)",
+      "theme": "Foundation — contemplative theme",
+      "evidence": "Exact proportional synthesis",
+      "source": "public-release/genesis-v1/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "g285",
+      "name": "285 · Restoration",
+      "group": "Genesis",
+      "tones": [
+        285,
+        305.76324966227895,
+        590.7632496622789
+      ],
+      "formula": "s × (1, 34150/31831, 65981/31831)",
+      "theme": "Restoration — contemplative theme",
+      "evidence": "Exact proportional synthesis",
+      "source": "public-release/genesis-v1/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "g396",
+      "name": "396 · Release",
+      "group": "Genesis",
+      "tones": [
+        396,
+        424.8499890044297,
+        820.8499890044296
+      ],
+      "formula": "s × (1, 34150/31831, 65981/31831)",
+      "theme": "Release — contemplative theme",
+      "evidence": "Exact proportional synthesis",
+      "source": "public-release/genesis-v1/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "g417",
+      "name": "417 · Transformation",
+      "group": "Genesis",
+      "tones": [
+        417,
+        447.3799126637555,
+        864.3799126637554
+      ],
+      "formula": "s × (1, 34150/31831, 65981/31831)",
+      "theme": "Transformation — contemplative theme",
+      "evidence": "Exact proportional synthesis",
+      "source": "public-release/genesis-v1/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "g528",
+      "name": "528 · Integration",
+      "group": "Genesis",
+      "tones": [
+        528,
+        566.4666520059062,
+        1094.466652005906
+      ],
+      "formula": "s × (1, 34150/31831, 65981/31831)",
+      "theme": "Integration — contemplative theme",
+      "evidence": "Exact proportional synthesis",
+      "source": "public-release/genesis-v1/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "g639",
+      "name": "639 · Connection",
+      "group": "Genesis",
+      "tones": [
+        639,
+        685.553391348057,
+        1324.553391348057
+      ],
+      "formula": "s × (1, 34150/31831, 65981/31831)",
+      "theme": "Connection — contemplative theme",
+      "evidence": "Exact proportional synthesis",
+      "source": "public-release/genesis-v1/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "g741",
+      "name": "741 · Clarity",
+      "group": "Genesis",
+      "tones": [
+        741,
+        794.9844491219252,
+        1535.984449121925
+      ],
+      "formula": "s × (1, 34150/31831, 65981/31831)",
+      "theme": "Clarity — contemplative theme",
+      "evidence": "Exact proportional synthesis",
+      "source": "public-release/genesis-v1/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "g852",
+      "name": "852 · Awareness",
+      "group": "Genesis",
+      "tones": [
+        852,
+        914.0711884640759,
+        1766.0711884640757
+      ],
+      "formula": "s × (1, 34150/31831, 65981/31831)",
+      "theme": "Awareness — contemplative theme",
+      "evidence": "Exact proportional synthesis",
+      "source": "public-release/genesis-v1/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "g963",
+      "name": "963 · Unity",
+      "group": "Genesis",
+      "tones": [
+        963,
+        1033.1579278062268,
+        1996.1579278062266
+      ],
+      "formula": "s × (1, 34150/31831, 65981/31831)",
+      "theme": "Unity — contemplative theme",
+      "evidence": "Exact proportional synthesis",
+      "source": "public-release/genesis-v1/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "heart0",
+      "name": "Deep Heart",
+      "group": "Sandalphon",
+      "tones": [
+        109.18029096104021,
+        218.36058192208043,
+        327.54087288312064
+      ],
+      "formula": "Triple radius",
+      "theme": "Circular integration and complementarity",
+      "evidence": "Calculated isolated/scaled loop or selected orders; synthesized",
+      "source": "research/vesica_heart_v51/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "heart1",
+      "name": "Expanded Heart",
+      "group": "Sandalphon",
+      "tones": [
+        163.77043644156032,
+        327.54087288312064,
+        491.31130932468096
+      ],
+      "formula": "Double radius",
+      "theme": "Circular integration and complementarity",
+      "evidence": "Calculated isolated/scaled loop or selected orders; synthesized",
+      "source": "research/vesica_heart_v51/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "heart2",
+      "name": "Circle Seed",
+      "group": "Sandalphon",
+      "tones": [
+        218.36058192208043,
+        436.72116384416086,
+        655.0817457662413
+      ],
+      "formula": "Full circular perimeter",
+      "theme": "Circular integration and complementarity",
+      "evidence": "Calculated isolated/scaled loop or selected orders; synthesized",
+      "source": "research/vesica_heart_v51/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "heart3",
+      "name": "Vesica Heart",
+      "group": "Sandalphon",
+      "tones": [
+        327.54087288312064,
+        655.0817457662413,
+        982.6226186493619
+      ],
+      "formula": "Standard lens perimeter",
+      "theme": "Circular integration and complementarity",
+      "evidence": "Calculated isolated/scaled loop or selected orders; synthesized",
+      "source": "research/vesica_heart_v51/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "heart4",
+      "name": "Inner Lens",
+      "group": "Sandalphon",
+      "tones": [
+        655.0817457662413,
+        1310.1634915324826,
+        1965.2452372987239
+      ],
+      "formula": "Narrow lens; embedded compact-mode family",
+      "theme": "Circular integration and complementarity",
+      "evidence": "Calculated embedded graph modes; synthesized",
+      "source": "research/vesica_heart_v51/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "heart5",
+      "name": "Heart 2–3–5",
+      "group": "Sandalphon",
+      "tones": [
+        655.0817457662413,
+        982.6226186493619,
+        1637.7043644156033
+      ],
+      "formula": "Additive integer orders",
+      "theme": "Circular integration and complementarity",
+      "evidence": "Calculated isolated/scaled loop or selected orders; synthesized",
+      "source": "research/vesica_heart_v51/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "heart6",
+      "name": "Heart 3–5–8",
+      "group": "Sandalphon",
+      "tones": [
+        982.6226186493619,
+        1637.7043644156033,
+        2620.326983064965
+      ],
+      "formula": "Fibonacci harmonic orders",
+      "theme": "Circular integration and complementarity",
+      "evidence": "Calculated isolated/scaled loop or selected orders; synthesized",
+      "source": "research/vesica_heart_v51/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "heart7",
+      "name": "Heart 5–8–13",
+      "group": "Sandalphon",
+      "tones": [
+        1637.7043644156033,
+        2620.326983064965,
+        4258.031347480568
+      ],
+      "formula": "Fibonacci extension",
+      "theme": "Circular integration and complementarity",
+      "evidence": "Calculated isolated/scaled loop or selected orders; synthesized",
+      "source": "research/vesica_heart_v51/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "heart8",
+      "name": "Heart 8–13–21",
+      "group": "Sandalphon",
+      "tones": [
+        2620.326983064965,
+        4258.031347480568,
+        6878.358330545533
+      ],
+      "formula": "Fibonacci extension",
+      "theme": "Circular integration and complementarity",
+      "evidence": "Calculated isolated/scaled loop or selected orders; synthesized",
+      "source": "research/vesica_heart_v51/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "arch0",
+      "name": "Michael",
+      "group": "Geometry",
+      "tones": [
+        311.838808,
+        1562.413183,
+        1874.2519909999999
+      ],
+      "formula": "Two model-derived frequencies; third synthesized as sum",
+      "theme": "Stability — project symbolism",
+      "evidence": "Rounded model inputs; exact synthesized closure, not a third verified eigenmode",
+      "source": "research/pi_3d_v37/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "arch1",
+      "name": "Uriel",
+      "group": "Geometry",
+      "tones": [
+        354.976438,
+        449.933362,
+        804.9097999999999
+      ],
+      "formula": "Two model-derived frequencies; third synthesized as sum",
+      "theme": "Illumination — project symbolism",
+      "evidence": "Rounded model inputs; exact synthesized closure, not a third verified eigenmode",
+      "source": "research/pi_3d_v37/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "arch2",
+      "name": "Gabriel",
+      "group": "Geometry",
+      "tones": [
+        498.568659,
+        716.13211,
+        1214.700769
+      ],
+      "formula": "Two model-derived frequencies; third synthesized as sum",
+      "theme": "Communication — project symbolism",
+      "evidence": "Rounded model inputs; exact synthesized closure, not a third verified eigenmode",
+      "source": "research/pi_3d_v37/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "arch3",
+      "name": "Raphael",
+      "group": "Geometry",
+      "tones": [
+        483.474296,
+        608.285952,
+        1091.760248
+      ],
+      "formula": "Two model-derived frequencies; third synthesized as sum",
+      "theme": "Restoration — project symbolism",
+      "evidence": "Rounded model inputs; exact synthesized closure, not a third verified eigenmode",
+      "source": "research/pi_3d_v37/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "arch4",
+      "name": "Metatron K₁₃",
+      "group": "Geometry",
+      "tones": [
+        144.579812,
+        228.667042,
+        373.246854
+      ],
+      "formula": "Two model-derived frequencies; third synthesized as sum",
+      "theme": "Complementary geometry — project symbolism",
+      "evidence": "Rounded model inputs; exact synthesized closure, not a third verified eigenmode",
+      "source": "research/pi_3d_v37/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "meta1",
+      "name": "Metatron √1",
+      "group": "Geometry",
+      "tones": [
+        686,
+        1372,
+        2058
+      ],
+      "formula": "686n/√1",
+      "theme": "Angular comparison, not hierarchy",
+      "evidence": "Calculated metric-graph family; synthesized",
+      "source": "research/pi_3d_v38/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "meta3",
+      "name": "Metatron √3",
+      "group": "Geometry",
+      "tones": [
+        396.0622846640833,
+        792.1245693281666,
+        1188.1868539922498
+      ],
+      "formula": "686n/√3",
+      "theme": "Angular comparison, not hierarchy",
+      "evidence": "Calculated metric-graph family; synthesized",
+      "source": "research/pi_3d_v38/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "meta7",
+      "name": "Metatron √7",
+      "group": "Geometry",
+      "tones": [
+        259.2836284843299,
+        518.5672569686598,
+        777.8508854529896
+      ],
+      "formula": "686n/√7",
+      "theme": "Angular comparison, not hierarchy",
+      "evidence": "Calculated metric-graph family; synthesized",
+      "source": "research/pi_3d_v38/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pi111",
+      "name": "π–111 difference family",
+      "group": "Research",
+      "tones": [
+        111,
+        119.08673934215074,
+        230.08673934215074
+      ],
+      "formula": "111 × Genesis ratio",
+      "theme": "Difference lattice",
+      "evidence": "Calculated; synthesized",
+      "source": "research/pi_111_family/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "unity27",
+      "name": "Unity · 27 tones",
+      "group": "Research",
+      "tones": [
+        174,
+        186.6765103201282,
+        360.67651032012816,
+        285,
+        305.76324966227895,
+        590.7632496622789,
+        396,
+        424.8499890044297,
+        820.8499890044296,
+        417,
+        447.3799126637555,
+        864.3799126637554,
+        528,
+        566.4666520059062,
+        1094.466652005906,
+        639,
+        685.553391348057,
+        1324.553391348057,
+        741,
+        794.9844491219252,
+        1535.984449121925,
+        852,
+        914.0711884640759,
+        1766.0711884640757,
+        963,
+        1033.1579278062268,
+        1996.1579278062266
+      ],
+      "formula": "Nine proportional Genesis triads",
+      "theme": "Collective unity",
+      "evidence": "Designed superposition; synthesized",
+      "source": "research/pi_solfeggio_v01/README.md",
+      "phases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "yesh",
+      "name": "YESH · 528 bridge",
+      "group": "Research",
+      "tones": [
+        514.5325248971128,
+        13.448503861015991,
+        527.9810287581288,
+        528
+      ],
+      "formula": "Manifest reference; near-closure, not an exact triad",
+      "theme": "Comparative number symbolism",
+      "evidence": "Synthetic comparison, not validated physical interaction",
+      "source": "research/pi_solfeggio_v01/README.md",
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "control500",
+      "name": "500 Hz comparison",
+      "group": "Controls",
+      "tones": [
+        500,
+        536.4267537934718,
+        1036.4267537934718
+      ],
+      "formula": "500 × Genesis ratio",
+      "theme": "Neutral comparison",
+      "evidence": "Synthetic control",
+      "source": "research/pi_solfeggio_v01/README.md",
+      "phases": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "controlphase",
+      "name": "528 · phase-offset comparison",
+      "group": "Controls",
+      "tones": [
+        528,
+        566.4666520059062,
+        1094.466652005906
+      ],
+      "formula": "Same frequencies; third phase π/2",
+      "theme": "Phase comparison",
+      "evidence": "Synthetic control",
+      "source": "research/pi_solfeggio_v01/README.md",
+      "phases": [
+        0,
+        0,
+        1.5707963267948966
+      ]
+    }
+  ],
+  "records": [
+    {
+      "path": "research/2026-12-05-solfeggio-111-lattice-pressure-test.md",
+      "title": "2026-12-05-solfeggio-111-lattice-pressure-test"
+    },
+    {
+      "path": "research/genesis-collective-v0.2/README.md",
+      "title": "genesis-collective-v0.2"
+    },
+    {
+      "path": "research/genesis-open-lab-v0.1/README.md",
+      "title": "genesis-open-lab-v0.1"
+    },
+    {
+      "path": "research/phase_lab_v021/README.md",
+      "title": "phase lab v021"
+    },
+    {
+      "path": "research/pi111_yesh_bridge_v01/README.md",
+      "title": "pi111 yesh bridge v01"
+    },
+    {
+      "path": "research/pi22_photonic_sonification/README.md",
+      "title": "pi22 photonic sonification",
+      "local": "research-library/pi22_photonic_sonification.md"
+    },
+    {
+      "path": "research/pi22_photonic_sonification/V3.md",
+      "title": "pi22 photonic sonification/V3"
+    },
+    {
+      "path": "research/pi_111_family/README.md",
+      "title": "pi 111 family",
+      "local": "research-library/pi_111_family.md"
+    },
+    {
+      "path": "research/pi_3d_v20/README.md",
+      "title": "pi 3d v20"
+    },
+    {
+      "path": "research/pi_3d_v21/README.md",
+      "title": "pi 3d v21"
+    },
+    {
+      "path": "research/pi_3d_v22/README.md",
+      "title": "pi 3d v22"
+    },
+    {
+      "path": "research/pi_3d_v23/README.md",
+      "title": "pi 3d v23"
+    },
+    {
+      "path": "research/pi_3d_v24/README.md",
+      "title": "pi 3d v24"
+    },
+    {
+      "path": "research/pi_3d_v25/README.md",
+      "title": "pi 3d v25"
+    },
+    {
+      "path": "research/pi_3d_v26/README.md",
+      "title": "pi 3d v26"
+    },
+    {
+      "path": "research/pi_3d_v27/README.md",
+      "title": "pi 3d v27"
+    },
+    {
+      "path": "research/pi_3d_v28/README.md",
+      "title": "pi 3d v28"
+    },
+    {
+      "path": "research/pi_3d_v29/README.md",
+      "title": "pi 3d v29"
+    },
+    {
+      "path": "research/pi_3d_v30/README.md",
+      "title": "pi 3d v30"
+    },
+    {
+      "path": "research/pi_3d_v31/README.md",
+      "title": "pi 3d v31"
+    },
+    {
+      "path": "research/pi_3d_v32/README.md",
+      "title": "pi 3d v32"
+    },
+    {
+      "path": "research/pi_3d_v33/README.md",
+      "title": "pi 3d v33"
+    },
+    {
+      "path": "research/pi_3d_v34/README.md",
+      "title": "pi 3d v34"
+    },
+    {
+      "path": "research/pi_3d_v35/README.md",
+      "title": "pi 3d v35"
+    },
+    {
+      "path": "research/pi_3d_v35_100/README.md",
+      "title": "pi 3d v35 100"
+    },
+    {
+      "path": "research/pi_3d_v36/README.md",
+      "title": "pi 3d v36"
+    },
+    {
+      "path": "research/pi_3d_v37/README.md",
+      "title": "pi 3d v37",
+      "local": "research-library/pi_3d_v37.md"
+    },
+    {
+      "path": "research/pi_3d_v38/README.md",
+      "title": "pi 3d v38",
+      "local": "research-library/pi_3d_v38.md"
+    },
+    {
+      "path": "research/pi_3d_v39/README.md",
+      "title": "pi 3d v39"
+    },
+    {
+      "path": "research/pi_3d_v40/README.md",
+      "title": "pi 3d v40"
+    },
+    {
+      "path": "research/pi_3d_v41/README.md",
+      "title": "pi 3d v41"
+    },
+    {
+      "path": "research/pi_3d_v42/README.md",
+      "title": "pi 3d v42",
+      "local": "research-library/pi_3d_v42.md"
+    },
+    {
+      "path": "research/pi_3d_v43/README.md",
+      "title": "pi 3d v43"
+    },
+    {
+      "path": "research/pi_3d_v44/README.md",
+      "title": "pi 3d v44"
+    },
+    {
+      "path": "research/pi_3d_v45/README.md",
+      "title": "pi 3d v45"
+    },
+    {
+      "path": "research/pi_3d_v46/README.md",
+      "title": "pi 3d v46",
+      "local": "research-library/pi_3d_v46.md"
+    },
+    {
+      "path": "research/pi_3d_v47/README.md",
+      "title": "pi 3d v47"
+    },
+    {
+      "path": "research/pi_3d_v48/README.md",
+      "title": "pi 3d v48",
+      "local": "research-library/pi_3d_v48.md"
+    },
+    {
+      "path": "research/pi_3d_v49/README.md",
+      "title": "pi 3d v49"
+    },
+    {
+      "path": "research/pi_3d_v50/README.md",
+      "title": "pi 3d v50",
+      "local": "research-library/pi_3d_v50.md"
+    },
+    {
+      "path": "research/pi_adaptive_geometry_v01/README.md",
+      "title": "pi adaptive geometry v01"
+    },
+    {
+      "path": "research/pi_adaptive_restoration_v01/README.md",
+      "title": "pi adaptive restoration v01"
+    },
+    {
+      "path": "research/pi_fingerprint_v01/README.md",
+      "title": "pi fingerprint v01"
+    },
+    {
+      "path": "research/pi_geometric_tomography_v01/README.md",
+      "title": "pi geometric tomography v01"
+    },
+    {
+      "path": "research/pi_gs_v06/README.md",
+      "title": "pi gs v06"
+    },
+    {
+      "path": "research/pi_gs_v07/README.md",
+      "title": "pi gs v07"
+    },
+    {
+      "path": "research/pi_gs_v08/README.md",
+      "title": "pi gs v08"
+    },
+    {
+      "path": "research/pi_gs_v09/README.md",
+      "title": "pi gs v09"
+    },
+    {
+      "path": "research/pi_gs_v10/README.md",
+      "title": "pi gs v10"
+    },
+    {
+      "path": "research/pi_gs_v11/README.md",
+      "title": "pi gs v11"
+    },
+    {
+      "path": "research/pi_gs_v12/README.md",
+      "title": "pi gs v12"
+    },
+    {
+      "path": "research/pi_gs_v13/README.md",
+      "title": "pi gs v13"
+    },
+    {
+      "path": "research/pi_gs_v14/README.md",
+      "title": "pi gs v14"
+    },
+    {
+      "path": "research/pi_ha_v15/README.md",
+      "title": "pi ha v15"
+    },
+    {
+      "path": "research/pi_ha_v16/README.md",
+      "title": "pi ha v16"
+    },
+    {
+      "path": "research/pi_ha_v17/README.md",
+      "title": "pi ha v17"
+    },
+    {
+      "path": "research/pi_hg_v17/README.md",
+      "title": "pi hg v17"
+    },
+    {
+      "path": "research/pi_hg_v18/README.md",
+      "title": "pi hg v18"
+    },
+    {
+      "path": "research/pi_hi_v19/README.md",
+      "title": "pi hi v19"
+    },
+    {
+      "path": "research/pi_hi_v20/README.md",
+      "title": "pi hi v20"
+    },
+    {
+      "path": "research/pi_hi_v21/README.md",
+      "title": "pi hi v21"
+    },
+    {
+      "path": "research/pi_hi_v22/README.md",
+      "title": "pi hi v22"
+    },
+    {
+      "path": "research/pi_hypothesis_discrimination_v01/README.md",
+      "title": "pi hypothesis discrimination v01"
+    },
+    {
+      "path": "research/pi_iam_alignment_v01/README.md",
+      "title": "pi iam alignment v01"
+    },
+    {
+      "path": "research/pi_integrated_v01/README.md",
+      "title": "pi integrated v01"
+    },
+    {
+      "path": "research/pi_interaction_topology_v01/README.md",
+      "title": "pi interaction topology v01"
+    },
+    {
+      "path": "research/pi_inverse_v01/README.md",
+      "title": "pi inverse v01",
+      "local": "research-library/pi_inverse_v01.md"
+    },
+    {
+      "path": "research/pi_nonlinear_v01/README.md",
+      "title": "pi nonlinear v01"
+    },
+    {
+      "path": "research/pi_polyphonic_v01/README.md",
+      "title": "pi polyphonic v01"
+    },
+    {
+      "path": "research/pi_probability_v01/README.md",
+      "title": "pi probability v01"
+    },
+    {
+      "path": "research/pi_restoration_v01/README.md",
+      "title": "pi restoration v01"
+    },
+    {
+      "path": "research/pi_robust_intelligence_v01/README.md",
+      "title": "pi robust intelligence v01"
+    },
+    {
+      "path": "research/pi_self_calibration_v01/README.md",
+      "title": "pi self calibration v01"
+    },
+    {
+      "path": "research/pi_sg_v01/README.md",
+      "title": "pi sg v01"
+    },
+    {
+      "path": "research/pi_sg_v02/README.md",
+      "title": "pi sg v02"
+    },
+    {
+      "path": "research/pi_sg_v03/README.md",
+      "title": "pi sg v03"
+    },
+    {
+      "path": "research/pi_sg_v04/README.md",
+      "title": "pi sg v04"
+    },
+    {
+      "path": "research/pi_sg_v05/README.md",
+      "title": "pi sg v05"
+    },
+    {
+      "path": "research/pi_sg_v06/README.md",
+      "title": "pi sg v06"
+    },
+    {
+      "path": "research/pi_sg_v07/README.md",
+      "title": "pi sg v07"
+    },
+    {
+      "path": "research/pi_sg_v08/README.md",
+      "title": "pi sg v08"
+    },
+    {
+      "path": "research/pi_sg_v09/README.md",
+      "title": "pi sg v09"
+    },
+    {
+      "path": "research/pi_sg_v10/README.md",
+      "title": "pi sg v10"
+    },
+    {
+      "path": "research/pi_sg_v11/README.md",
+      "title": "pi sg v11"
+    },
+    {
+      "path": "research/pi_sg_v12/README.md",
+      "title": "pi sg v12"
+    },
+    {
+      "path": "research/pi_sg_v13/README.md",
+      "title": "pi sg v13"
+    },
+    {
+      "path": "research/pi_sg_v14/README.md",
+      "title": "pi sg v14"
+    },
+    {
+      "path": "research/pi_sg_v15/README.md",
+      "title": "pi sg v15"
+    },
+    {
+      "path": "research/pi_sg_v16/README.md",
+      "title": "pi sg v16"
+    },
+    {
+      "path": "research/pi_sigil_v01/README.md",
+      "title": "pi sigil v01"
+    },
+    {
+      "path": "research/pi_sigil_v02/README.md",
+      "title": "pi sigil v02"
+    },
+    {
+      "path": "research/pi_sigil_v03/README.md",
+      "title": "pi sigil v03"
+    },
+    {
+      "path": "research/pi_sigil_v04/README.md",
+      "title": "pi sigil v04"
+    },
+    {
+      "path": "research/pi_sigil_v05/README.md",
+      "title": "pi sigil v05"
+    },
+    {
+      "path": "research/pi_solfeggio_v01/README.md",
+      "title": "pi solfeggio v01",
+      "local": "research-library/pi_solfeggio_v01.md"
+    },
+    {
+      "path": "research/pi_spatial_v01/README.md",
+      "title": "pi spatial v01"
+    },
+    {
+      "path": "research/pi_stability_v01/README.md",
+      "title": "pi stability v01"
+    },
+    {
+      "path": "research/pi_temporal_v01/README.md",
+      "title": "pi temporal v01"
+    },
+    {
+      "path": "research/pi_unified_inference_v01/README.md",
+      "title": "pi unified inference v01"
+    },
+    {
+      "path": "research/pi_v10_inverse_design/README.md",
+      "title": "pi v10 inverse design"
+    },
+    {
+      "path": "research/pi_v13_frequency_lattice/README.md",
+      "title": "pi v13 frequency lattice"
+    },
+    {
+      "path": "research/pi_v14_programmable_geometry/README.md",
+      "title": "pi v14 programmable geometry"
+    },
+    {
+      "path": "research/pi_v15_network_tomography/README.md",
+      "title": "pi v15 network tomography"
+    },
+    {
+      "path": "research/pi_v16_adaptive_intelligence/README.md",
+      "title": "pi v16 adaptive intelligence"
+    },
+    {
+      "path": "research/pi_v17_shadow_integration/README.md",
+      "title": "pi v17 shadow integration"
+    },
+    {
+      "path": "research/pi_v18_hypothesis_intelligence/README.md",
+      "title": "pi v18 hypothesis intelligence"
+    },
+    {
+      "path": "research/pi_v20_observable_geometric_intelligence/README.md",
+      "title": "pi v20 observable geometric intelligence"
+    },
+    {
+      "path": "research/pi_v21_compassionate_experimental_intelligence/README.md",
+      "title": "pi v21 compassionate experimental intelligence"
+    },
+    {
+      "path": "research/pi_v22_compositional_intelligence/README.md",
+      "title": "pi v22 compositional intelligence"
+    },
+    {
+      "path": "research/pi_v23_intelligence_of_discernment/README.md",
+      "title": "pi v23 intelligence of discernment"
+    },
+    {
+      "path": "research/pi_v24_v25_unified_genesis/README.md",
+      "title": "pi v24 v25 unified genesis"
+    },
+    {
+      "path": "research/pi_v27_multidimensional_geometric_spectrum/README.md",
+      "title": "pi v27 multidimensional geometric spectrum"
+    },
+    {
+      "path": "research/pi_v30_hebrew_composition_engine/README.md",
+      "title": "pi v30 hebrew composition engine"
+    },
+    {
+      "path": "research/pi_v31_hebrew_geometric_interference/README.md",
+      "title": "pi v31 hebrew geometric interference"
+    },
+    {
+      "path": "research/pi_v32_geometric_harmonic_alchemy/README.md",
+      "title": "pi v32 geometric harmonic alchemy"
+    },
+    {
+      "path": "research/pi_v34_yesh_dual_frequency/README.md",
+      "title": "pi v34 yesh dual frequency"
+    },
+    {
+      "path": "research/pi_v35_yesh_phase_synchronization/README.md",
+      "title": "pi v35 yesh phase synchronization"
+    },
+    {
+      "path": "research/pi_vf_v17/README.md",
+      "title": "pi vf v17"
+    },
+    {
+      "path": "research/pi_vf_v18/README.md",
+      "title": "pi vf v18"
+    },
+    {
+      "path": "research/pi_vf_v19/README.md",
+      "title": "pi vf v19"
+    },
+    {
+      "path": "research/triadic_harmony_principle.md",
+      "title": "triadic harmony principle",
+      "local": "research-library/triadic_harmony_principle.md"
+    },
+    {
+      "path": "research/vesica_heart_v51/README.md",
+      "title": "vesica heart v51",
+      "local": "research-library/vesica_heart_v51.md"
+    }
+  ],
+  "chapters": [
+    [
+      "Start here",
+      "Sound is a repeating pressure variation. Frequency measures cycles per second (Hz). A triad here means three tones, not necessarily a conventional musical chord. Exact additive closure is a mathematical relationship, not proof of physical energy transfer.",
+      "Try Genesis, then compare its scaled anchors."
+    ],
+    [
+      "The heart of the flower",
+      "For two equal circles with radius r and center separation d, their intersection perimeter is L = 4r acos(d/2r). A periodic scalar wave has fₙ = nc/L. At r = 0.25 m, d = r and c = 343 m/s, the fundamental is 1029/π Hz. The narrower d = √3 r lens doubles it.",
+      "Change radius and separation in the geometry explorer."
+    ],
+    [
+      "Harmonic geometry",
+      "The flower expands through C = 1 + 3N(N+1) circles. In the ideal graph model, the selected vertex-zero triadic subspace has dimension 45N² + 27N − 2, not that many distinct frequencies. Curvature changes can preserve lengths in an ideal graph but real materials may respond differently.",
+      "Explore the six expansions; see v4.2."
+    ],
+    [
+      "Phase, interaction and evidence",
+      "Phase closure φ₃−φ₁−φ₂ = 0 is distinct from frequency closure. Linear mixing does not generate a new sum tone. A nonlinear interaction can generate sums and differences; distinguish a synthesized third tone from a measured output using two-tone and single-tone controls.",
+      "Use the waveform viewer and the phase-offset comparison."
+    ],
+    [
+      "Stability and conservation",
+      "The v4.3 equilibrium is exact in a reduced Hamiltonian. v4.4–4.8 investigate transverse instability, complementary projections and local signed links. These simulations conserve model action; they are not demonstrations of physical efficiency or energy creation.",
+      "Research archive: v4.3–v4.8."
+    ],
+    [
+      "Calibration and loss",
+      "The v4.9 synthetic delay/polarity model uses phase proportional to harmonic order. v5.0 adds quadratic phase curvature. Held-out synthetic tests distinguish the two. Passive equalization trades absolute retained action against proportional balance.",
+      "Research archive: v4.9–v5.0."
+    ],
+    [
+      "Philosophy & symbolism",
+      "Sandalphon is the project's circular integration metaphor; Metatron is a complementary angular lens. The Monad symbolizes unity. These are project interpretations, not established angelic frequency correspondences. Solfeggio themes are contemplative labels, not medical indications.",
+      "Explore symbolism independently of scientific evidence."
+    ],
+    [
+      "Experiment responsibly",
+      "Record raw signals, fixed gain, apparatus geometry, temperature, repeated controls and uncertainty. Compare measured spectra with calculated predictions. No therapeutic benefits or physical resonance of a person are established by this project. Use comfortable sound levels; stop if uncomfortable.",
+      "Contribute reproducible data and methods, not unsupported claims."
+    ]
+  ]
+}
