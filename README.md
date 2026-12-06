@@ -1,5 +1,9 @@
 # GENESIS / π — The harmonic atlas
 
+Current development instructions and release hold: [AGENTS.md](AGENTS.md) and
+[DEVELOPMENT.md](DEVELOPMENT.md). Historical release notes below retain their
+original dates and limitations; the current catalog contains 93 references.
+
 Release candidate for the existing Genesis site. Open index.html in a modern browser or serve the repository root as a static website. No external libraries, build step or account required. Audio is newly synthesized from the catalog, not the original archived bytes.
 
 89 searchable frequency references (Genesis, Sandalphon, geometry, original registry, Hebrew model, difference lattice and controls), 122 indexed research records, 12 selected research copies, eight learning chapters, interactive flower and lens geometry, live phase comparison and local WAV export. The Project π source repository remains private; other source links require access. No clinical effects or physical coupling are established by synthesis. Read each record's evidence class.

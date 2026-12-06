@@ -1,0 +1,410 @@
+{
+  "method": "decoded-media-validation-v1",
+  "results": [
+    {
+      "id": "g174",
+      "gitBlob": "fd6c490ac501c4eabe12c71105f6b1b83044df9c",
+      "bytes": 3362039,
+      "video": {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "pix_fmt": "yuv420p",
+        "width": 512,
+        "height": 910,
+        "avg_frame_rate": "15/1"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "profile": "LC",
+        "sample_rate": "48000",
+        "channels": 1
+      },
+      "durationSeconds": 20.0,
+      "fastStart": true,
+      "decodedFrames": 300,
+      "adjacentFrameChanges": 299,
+      "fullAudioDecode": true,
+      "soundtrackComponents": [
+        {
+          "catalogHz": 174,
+          "peakHzOnQuarterHzGrid": 174,
+          "amplitude": 0.079184,
+          "nearbyBandRatio": 7150.91
+        },
+        {
+          "catalogHz": 186.6765103201282,
+          "peakHzOnQuarterHzGrid": 186.6765103201282,
+          "amplitude": 0.079173,
+          "nearbyBandRatio": 3219.83
+        },
+        {
+          "catalogHz": 360.67651032012816,
+          "peakHzOnQuarterHzGrid": 360.67651032012816,
+          "amplitude": 0.079131,
+          "nearbyBandRatio": 3077.87
+        }
+      ],
+      "rootAsset": "byte-identical"
+    },
+    {
+      "id": "g285",
+      "gitBlob": "80c66605f14abf2ebad9e3e7ea65813debab947b",
+      "bytes": 4429644,
+      "video": {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "pix_fmt": "yuv420p",
+        "width": 512,
+        "height": 910,
+        "avg_frame_rate": "15/1"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "profile": "LC",
+        "sample_rate": "48000",
+        "channels": 1
+      },
+      "durationSeconds": 20.0,
+      "fastStart": true,
+      "decodedFrames": 300,
+      "adjacentFrameChanges": 299,
+      "fullAudioDecode": true,
+      "soundtrackComponents": [
+        {
+          "catalogHz": 285,
+          "peakHzOnQuarterHzGrid": 285,
+          "amplitude": 0.079155,
+          "nearbyBandRatio": 3540.19
+        },
+        {
+          "catalogHz": 305.76324966227895,
+          "peakHzOnQuarterHzGrid": 305.76324966227895,
+          "amplitude": 0.079168,
+          "nearbyBandRatio": 3130.86
+        },
+        {
+          "catalogHz": 590.7632496622789,
+          "peakHzOnQuarterHzGrid": 590.7632496622789,
+          "amplitude": 0.079164,
+          "nearbyBandRatio": 4022.51
+        }
+      ],
+      "rootAsset": "byte-identical"
+    },
+    {
+      "id": "g396",
+      "gitBlob": "1550c25dcd8b6bb072705e93eaa41f2c7f59dadc",
+      "bytes": 5309284,
+      "video": {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "pix_fmt": "yuv420p",
+        "width": 512,
+        "height": 910,
+        "avg_frame_rate": "15/1"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "profile": "LC",
+        "sample_rate": "48000",
+        "channels": 1
+      },
+      "durationSeconds": 20.0,
+      "fastStart": true,
+      "decodedFrames": 300,
+      "adjacentFrameChanges": 299,
+      "fullAudioDecode": true,
+      "soundtrackComponents": [
+        {
+          "catalogHz": 396,
+          "peakHzOnQuarterHzGrid": 396,
+          "amplitude": 0.079153,
+          "nearbyBandRatio": 10167.91
+        },
+        {
+          "catalogHz": 424.8499890044297,
+          "peakHzOnQuarterHzGrid": 424.8499890044297,
+          "amplitude": 0.079145,
+          "nearbyBandRatio": 5119.6
+        },
+        {
+          "catalogHz": 820.8499890044296,
+          "peakHzOnQuarterHzGrid": 820.8499890044296,
+          "amplitude": 0.079156,
+          "nearbyBandRatio": 4810.06
+        }
+      ],
+      "rootAsset": "byte-identical"
+    },
+    {
+      "id": "g417",
+      "gitBlob": "2efdcf18eb91b250fcb3ff291871c2bdde11830c",
+      "bytes": 5457953,
+      "video": {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "pix_fmt": "yuv420p",
+        "width": 512,
+        "height": 910,
+        "avg_frame_rate": "15/1"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "profile": "LC",
+        "sample_rate": "48000",
+        "channels": 1
+      },
+      "durationSeconds": 20.0,
+      "fastStart": true,
+      "decodedFrames": 300,
+      "adjacentFrameChanges": 299,
+      "fullAudioDecode": true,
+      "soundtrackComponents": [
+        {
+          "catalogHz": 417,
+          "peakHzOnQuarterHzGrid": 417,
+          "amplitude": 0.079143,
+          "nearbyBandRatio": 4218.12
+        },
+        {
+          "catalogHz": 447.3799126637555,
+          "peakHzOnQuarterHzGrid": 447.3799126637555,
+          "amplitude": 0.079159,
+          "nearbyBandRatio": 5046.28
+        },
+        {
+          "catalogHz": 864.3799126637554,
+          "peakHzOnQuarterHzGrid": 864.3799126637554,
+          "amplitude": 0.079171,
+          "nearbyBandRatio": 4216.44
+        }
+      ],
+      "rootAsset": "byte-identical"
+    },
+    {
+      "id": "g528",
+      "gitBlob": "3687dafc264553c02ba04e4b9d2cb91da4d9b688",
+      "bytes": 6003985,
+      "video": {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "pix_fmt": "yuv420p",
+        "width": 512,
+        "height": 910,
+        "avg_frame_rate": "15/1"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "profile": "LC",
+        "sample_rate": "48000",
+        "channels": 1
+      },
+      "durationSeconds": 20.0,
+      "fastStart": true,
+      "decodedFrames": 300,
+      "adjacentFrameChanges": 299,
+      "fullAudioDecode": true,
+      "soundtrackComponents": [
+        {
+          "catalogHz": 528,
+          "peakHzOnQuarterHzGrid": 528,
+          "amplitude": 0.079155,
+          "nearbyBandRatio": 3853.38
+        },
+        {
+          "catalogHz": 566.4666520059062,
+          "peakHzOnQuarterHzGrid": 566.4666520059062,
+          "amplitude": 0.079174,
+          "nearbyBandRatio": 4529.23
+        },
+        {
+          "catalogHz": 1094.466652005906,
+          "peakHzOnQuarterHzGrid": 1094.466652005906,
+          "amplitude": 0.079137,
+          "nearbyBandRatio": 8682.88
+        }
+      ],
+      "rootAsset": "byte-identical"
+    },
+    {
+      "id": "g639",
+      "gitBlob": "daec73de3ec39ea848748d0507d4dcbe4397f7a2",
+      "bytes": 6283159,
+      "video": {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "pix_fmt": "yuv420p",
+        "width": 512,
+        "height": 910,
+        "avg_frame_rate": "15/1"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "profile": "LC",
+        "sample_rate": "48000",
+        "channels": 1
+      },
+      "durationSeconds": 20.0,
+      "fastStart": true,
+      "decodedFrames": 300,
+      "adjacentFrameChanges": 299,
+      "fullAudioDecode": true,
+      "soundtrackComponents": [
+        {
+          "catalogHz": 639,
+          "peakHzOnQuarterHzGrid": 639,
+          "amplitude": 0.079143,
+          "nearbyBandRatio": 3755.79
+        },
+        {
+          "catalogHz": 685.553391348057,
+          "peakHzOnQuarterHzGrid": 685.553391348057,
+          "amplitude": 0.079181,
+          "nearbyBandRatio": 4918.3
+        },
+        {
+          "catalogHz": 1324.553391348057,
+          "peakHzOnQuarterHzGrid": 1324.553391348057,
+          "amplitude": 0.079163,
+          "nearbyBandRatio": 3972.52
+        }
+      ],
+      "rootAsset": "byte-identical"
+    },
+    {
+      "id": "g741",
+      "gitBlob": "5d8806917664b61cc03fdd7320b337e0684be582",
+      "bytes": 6480422,
+      "video": {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "pix_fmt": "yuv420p",
+        "width": 512,
+        "height": 910,
+        "avg_frame_rate": "15/1"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "profile": "LC",
+        "sample_rate": "48000",
+        "channels": 1
+      },
+      "durationSeconds": 20.0,
+      "fastStart": true,
+      "decodedFrames": 300,
+      "adjacentFrameChanges": 299,
+      "fullAudioDecode": true,
+      "soundtrackComponents": [
+        {
+          "catalogHz": 741,
+          "peakHzOnQuarterHzGrid": 741,
+          "amplitude": 0.079165,
+          "nearbyBandRatio": 6280.09
+        },
+        {
+          "catalogHz": 794.9844491219252,
+          "peakHzOnQuarterHzGrid": 794.9844491219252,
+          "amplitude": 0.07915,
+          "nearbyBandRatio": 5447.12
+        },
+        {
+          "catalogHz": 1535.984449121925,
+          "peakHzOnQuarterHzGrid": 1535.984449121925,
+          "amplitude": 0.07916,
+          "nearbyBandRatio": 4903.21
+        }
+      ],
+      "rootAsset": "absent"
+    },
+    {
+      "id": "g852",
+      "gitBlob": "85d98d2dd3443dab58bdcd11dec4bd18d193482b",
+      "bytes": 6792571,
+      "video": {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "pix_fmt": "yuv420p",
+        "width": 512,
+        "height": 910,
+        "avg_frame_rate": "15/1"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "profile": "LC",
+        "sample_rate": "48000",
+        "channels": 1
+      },
+      "durationSeconds": 20.0,
+      "fastStart": true,
+      "decodedFrames": 300,
+      "adjacentFrameChanges": 299,
+      "fullAudioDecode": true,
+      "soundtrackComponents": [
+        {
+          "catalogHz": 852,
+          "peakHzOnQuarterHzGrid": 852,
+          "amplitude": 0.079142,
+          "nearbyBandRatio": 7532.41
+        },
+        {
+          "catalogHz": 914.0711884640759,
+          "peakHzOnQuarterHzGrid": 914.0711884640759,
+          "amplitude": 0.079166,
+          "nearbyBandRatio": 5296.93
+        },
+        {
+          "catalogHz": 1766.0711884640757,
+          "peakHzOnQuarterHzGrid": 1766.0711884640757,
+          "amplitude": 0.079143,
+          "nearbyBandRatio": 6189.85
+        }
+      ],
+      "rootAsset": "absent"
+    },
+    {
+      "id": "g963",
+      "gitBlob": "ba505bbed2ae74803e109fce5bda089ed8011b8c",
+      "bytes": 7023425,
+      "video": {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "pix_fmt": "yuv420p",
+        "width": 512,
+        "height": 910,
+        "avg_frame_rate": "15/1"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "profile": "LC",
+        "sample_rate": "48000",
+        "channels": 1
+      },
+      "durationSeconds": 20.0,
+      "fastStart": true,
+      "decodedFrames": 300,
+      "adjacentFrameChanges": 299,
+      "fullAudioDecode": true,
+      "soundtrackComponents": [
+        {
+          "catalogHz": 963,
+          "peakHzOnQuarterHzGrid": 963,
+          "amplitude": 0.079137,
+          "nearbyBandRatio": 3540.48
+        },
+        {
+          "catalogHz": 1033.1579278062268,
+          "peakHzOnQuarterHzGrid": 1033.1579278062268,
+          "amplitude": 0.079169,
+          "nearbyBandRatio": 5393.54
+        },
+        {
+          "catalogHz": 1996.1579278062266,
+          "peakHzOnQuarterHzGrid": 1996.1579278062266,
+          "amplitude": 0.079151,
+          "nearbyBandRatio": 6297.59
+        }
+      ],
+      "rootAsset": "unique-preserved"
+    }
+  ]
+}
