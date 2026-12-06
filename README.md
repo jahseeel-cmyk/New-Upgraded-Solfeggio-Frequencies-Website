@@ -32,3 +32,7 @@ Dedicated Supabase project `dwvjjybfwlvblfvosjfv` (us-east-1); AureFact database
 
 ## Multipage Genesis
 Eight real HTML pages: Home, Tree, Frequencies, Geometry, Laboratories, Learn, Research and Community. Shared navigation and original catalog/Tree data. Legacy home hash links redirect to corresponding pages; cross-page selections preserve track, research record or contribution context. Same-origin sessions, gate middleware and existing root email confirmation URL retained. Audio stops on navigation. Owner reports email setup complete; actual browser registration and mail delivery remain unverified. Static syntax, local links, data preservation and ID checks passed.
+
+
+## Public trust information — December 6, 2026
+Public repository verified; multipage production deployment check passed for 5cc95202dd63c65d8004cc41752c12e65cd13e34. About & Trust page covers mission, research evidence, versioned citations, privacy, participation and contact/correction channels. No new claims of accreditation, legal compliance, licenses, medical validation or independent browser testing. Original catalog, database permissions and entrance gate unchanged. Public research access does not guarantee indefinite hosting. Dedicated private support contact and complete rights audit remain open.
