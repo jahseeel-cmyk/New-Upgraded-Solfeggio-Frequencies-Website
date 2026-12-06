@@ -14,3 +14,5 @@ Posts and replies are public under the author's GitHub account. Don't post ident
 
 ## Future native posting
 A dedicated authenticated data store with row-level security, moderation, spam protection, revision history, reporting and owner-only archive curation is required for direct in-site publishing without a GitHub account. Supabase is one suitable option; this release uses GitHub as a real shared public backend and does not pretend local drafts are shared records. No file uploads or real-time chat are provided by the Commons itself.
+
+The preserved founding release is https://github.com/jahseeel-cmyk/New-Upgraded-Solfeggio-Frequencies-Website/tree/2c9f3b139e089b54daaf6c00456783fbaba341e2. New drafts cite that snapshot in addition to their selected topic. A proposed, unexecuted Genesis-only database schema is available at backend/commons-schema.sql; never use the AureFact database for community storage. Native authenticated posting remains pending.
