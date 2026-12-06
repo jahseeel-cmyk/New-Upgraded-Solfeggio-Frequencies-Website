@@ -1,0 +1,47 @@
+{
+  "g174": {
+    "path": "/media/g174.mp4",
+    "external": "https://static.metricool.com/planner/202612/8603950-file-9857408233862064180.mp4",
+    "sha256": "7bcd17b60240a552dc5257469d643ebec3052d55b7afdc0322da29737568fe89"
+  },
+  "g285": {
+    "path": "/media/g285.mp4",
+    "external": "https://static.metricool.com/planner/202612/8603950-file-12422581446304269843.mp4",
+    "sha256": "4a9e90e8b3bfbab792f9c762c1b8ca60e93a61aded42227d9d100bf44044665e"
+  },
+  "g396": {
+    "path": "/media/g396.mp4",
+    "external": "https://static.metricool.com/planner/202612/8603950-file-12611957590066557455.mp4",
+    "sha256": "233f9a56d58041489ddee81d8d8055bd8cd2016c0f766e71e1af2404ce9bf688"
+  },
+  "g417": {
+    "path": "/media/g417.mp4",
+    "external": "https://static.metricool.com/planner/202612/8603950-file-10696760007103444134.mp4",
+    "sha256": "0bb2b9f9b67cec64320dcdc6ba08202fe4da8d727b2412130c0ccc5286c6d831"
+  },
+  "g528": {
+    "path": "/media/g528.mp4",
+    "external": "https://static.metricool.com/planner/202612/8603950-file-2860637971107462121.mp4",
+    "sha256": "d489b4e5b6785ca960bc8de013cd62119da26e3739d8f2b454d238fe994a7106"
+  },
+  "g639": {
+    "path": "/media/g639.mp4",
+    "external": "https://static.metricool.com/planner/202612/8603950-file-11292981834615595607.mp4",
+    "sha256": "b6b676d0406d7ed861a50baede68399b1a2884cff756c8139b5066866d03364f"
+  },
+  "g741": {
+    "path": "/media/g741.mp4",
+    "external": "https://static.metricool.com/planner/202612/8603950-file-12804433005853642367.mp4",
+    "sha256": "c06128c662b9bde3eb5df3c2e6fc08dac96c3f57fc4361764cda032ff934f27d"
+  },
+  "g852": {
+    "path": "/media/g852.mp4",
+    "external": "https://static.metricool.com/planner/202612/8603950-file-797453853495587610.mp4",
+    "sha256": "ba7c29b98d8750ad4b5e28be420302eb64d0a06fc5140a292db6a04d280934f0"
+  },
+  "g963": {
+    "path": "/media/g963.mp4",
+    "external": "https://static.metricool.com/planner/202612/8603950-file-7666320975459213683.mp4",
+    "sha256": "1c21ccfaf52a42f09699ee51a1aa8cb32bceaf2fb2d6a314862037040dceb932"
+  }
+}
