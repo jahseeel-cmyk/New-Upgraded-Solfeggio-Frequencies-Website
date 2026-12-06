@@ -2,7 +2,8 @@ import { createHash, createHmac, timingSafeEqual } from "node:crypto";
 import { next, ipAddress } from "@vercel/functions";
 
 const COOKIE = "__Host-genesis_intent";
-const ENDPOINT = "/__genesis_intent/choice";
+const ENDPOINT = "/";
+const LEGACY_ENDPOINT = "/__genesis_intent/choice";
 const AGE = 34560000; // 400 days, common browser persistence limit
 const VERSION = "v1";
 const EXIT = "https://example.com/";
@@ -16,7 +17,7 @@ function safeTarget(value, origin) {
   try {
     if(typeof value!=="string" || !value.startsWith("/") || value.startsWith("//") || value.includes("\\") || /[\x00-\x20\x7f]/.test(value)) return "/";
     const u=new URL(value,origin);
-    if(u.origin!==origin || u.pathname===ENDPOINT) return "/";
+    if(u.origin!==origin || u.pathname===LEGACY_ENDPOINT) return "/";
     return u.pathname+u.search+u.hash;
   } catch { return "/"; }
 }
@@ -48,16 +49,19 @@ export function makeGate({nextFn=next,ipFn=ipAddress,secret=process.env.GENESIS_
     const url=new URL(request.url), now=nowFn();
     const ip=ipFn(request)||"unavailable";
     const accepted=valid(getCookie(request),ip,url.host,secret,now);
-    if(url.pathname===ENDPOINT){
-      if(request.method!=="POST") return redirect("/");
+    if(url.pathname===LEGACY_ENDPOINT && request.method!=="POST") return redirect(new URL("/",url.origin).href);
+    if(request.method==="POST" && (url.pathname===ENDPOINT || url.pathname==="/index.html" || url.pathname===LEGACY_ENDPOINT)){
       const origin=request.headers.get("origin");
       if((origin&&origin!==url.origin)||request.headers.get("sec-fetch-site")==="cross-site")return new Response("Invalid origin",{status:403,headers});
       let form;
-      try{form=await request.formData()}catch{return new Response("Invalid submission",{status:400,headers})}
+      try{
+        const type=request.headers.get("content-type")||"";
+        form=type.includes("application/x-www-form-urlencoded") ? new URLSearchParams(await request.text()) : await request.formData();
+      }catch{return new Response("Invalid submission. Please return to the homepage and try again.",{status:400,headers})}
       const choice=form.get("choice");
       if(choice==="decline")return redirect(EXIT,cookie("",0));
       if(choice!=="accept")return new Response("Select one of the two options.",{status:400,headers});
-      return redirect(safeTarget(form.get("returnTo"),url.origin),cookie(token(ip,url.host,now+AGE,secret),AGE));
+      return redirect(new URL(safeTarget(form.get("returnTo"),url.origin),url.origin).href,cookie(token(ip,url.host,now+AGE,secret),AGE));
     }
     if(accepted)return nextFn({headers});
     if(request.method!=="GET"&&request.method!=="HEAD")return new Response("Intention required",{status:403,headers});
