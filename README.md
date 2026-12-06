@@ -40,3 +40,7 @@ Public repository verified; multipage production deployment check passed for 5cc
 
 ## Voluntary support
 `support.html` offers optional contributions through the owner-provided Cash App payment link. Every content-page footer includes a discreet labeled link to the support page and Cash App. No on-site payment handling, paywall, claim of nonprofit status or tax deductibility. External payment recipient and transactions have not been independently verified. Original research, gate and community access unchanged.
+
+
+## Connected frequency encyclopedia
+93 source-grounded editorial descriptions in `frequency-notes.js` (original catalog unchanged). Three additive public gate summaries in `research-additions.js`; 14 gates and 136 indexed records. `map.html` is the interactive local-neighborhood atlas; typed graph edges distinguish provenance, family membership, research progression, editorial alignment and model demos. It is a navigational model, not a physical causal graph. Frequency pages expose numerical tone anatomy, symbolic interpretations, limitations, related branches and community actions. No change to gate enforcement, original data or native database permissions. Full browser/device, external media and account workflow testing remains pending.
