@@ -1,2 +1,2 @@
-# Genesis visualizer media
-The nine original 20-second campaign MP4s have H.264 video and AAC audio. Place the matching uploaded originals here as g174.mp4, g285.mp4, g396.mp4, g417.mp4, g528.mp4, g639.mp4, g741.mp4, g852.mp4 and g963.mp4. SHA-256 checksums of the user-supplied originals are in visualizers.json. Scheduled campaign URLs are a fallback, not guaranteed permanent. The live parametric geometry and WAV playback do not depend on these videos.
+# Genesis replacement moving visualizers
+All nine g174–g963 MP4s are the owner-uploaded replacement exports. Git blob hashes and byte counts are in visualizers.json; the website uses matching cache-busted local paths, without the obsolete campaign-host fallback. Do not replace these with the earlier static exports. The MP4s are illustrative, with pre-rendered soundtracks; the live geometry is computed independently from the exact selected catalog values.
