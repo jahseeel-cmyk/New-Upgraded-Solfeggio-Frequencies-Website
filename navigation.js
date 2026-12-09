@@ -2,7 +2,7 @@
 "use strict";
 const $=id=>document.getElementById(id),page=document.body.dataset.page,go=(path,params={},hash="")=>{const u=new URL(path,location.origin);for(const [k,v] of Object.entries(params))if(v!=null)u.searchParams.set(k,String(v));u.hash=hash;location.assign(u.href)};
 const menu=$("navToggle"),nav=$("siteNav"),foot=document.querySelector(".footer-nav");
-for(const [id,label,path] of [["catalogs","Catalogs","/catalogs.html"],["map","Knowledge Map","/map.html"]]){
+for(const [id,label,path] of [["catalogs","Catalogs","/catalogs.html"],["meditation","Meditation","/meditation.html"],["map","Knowledge Map","/map.html"]]){
  const a=document.createElement("a");
  a.href=path;
  a.textContent=label;
