@@ -155,3 +155,7 @@ the checks.
 Physical device playback and connection-dependent Gate of Intention behavior still
 require verification. Experimental calibration and measured validation remain
 research workstreams. The public catalogs link to them as proposals where warranted.
+
+
+## 2026-12-09 — Sanctuarium 33-minute meditation studio
+Separate public Harmonic Arts page; preserves the existing 93-reference frequency library and live geometry laboratories. Four new browser-synthesized arrangements use the released Sanctuary signatures, 8/6/4/2 Hz beat knots at 0/360/840/1320 s, duration 1980 s, 21 disjoint rounds of the 231 gates, softened carriers and pure-ratio accompaniment. Distinct canvas art is artistic, not measured fields; optional MediaRecorder capture exports real-time visualizer video on compatible browsers, not pre-rendered video assets. No medical efficacy or EEG state claim. Existing Gate of Intention remains unchanged. Model integrity tests added; browser/audio/capture and production verification required before release. No private repository changes or new storage services.
