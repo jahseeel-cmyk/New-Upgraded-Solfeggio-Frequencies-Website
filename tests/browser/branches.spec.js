@@ -25,7 +25,7 @@ test("branch catalog follows a deep link, filters evidence, and restores context
   await expect(page.getByRole("status")).toContainText("No branches match");
   await expect(detail).toBeHidden();
   await page.getByRole("button", { name: "Clear filters" }).click();
-  await expect(page.getByRole("status")).toHaveText("16 branches shown");
+  await expect(page.getByRole("status")).toHaveText("17 branches shown");
   await expect(page.getByRole("searchbox")).toBeFocused();
   const jump = page.getByRole("link", { name: "Jump to selected branch" });
   if (await jump.isVisible()) {
