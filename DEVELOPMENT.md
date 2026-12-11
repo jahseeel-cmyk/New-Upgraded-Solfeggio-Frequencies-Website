@@ -162,3 +162,11 @@ Research source revision cca10c67; website baseline 7d5a8cba. The original 93-en
 
 ### Responsive release correction
 First full browser run 48805619005: 415 passed, 26 failed, all at the studio page-width assertion (five desktop Chromium, 21 iPhone WebKit). Earlier WAV readiness, title, geometry canvas and duration assertions succeeded on affected pages. Scope the correction to studio panels: wrap long provenance/formulas, constrain grid children and preserve independently scrollable numeric tables. No hidden page overflow, no numerical changes, no removed tests. Re-run all 441 browser cases before declaring verified.
+
+
+## December 11 — Lux living-form atlas
+Add 15 curated research studies, 118-element status registry and 118 source-backed mono references (252 total). No fabricated atomic pitches. Preserve founder catalog, gate, community and audio engine. Distinguish graph calibration, optical octave maps, constructed mixtures and physical measurements. Original stereo assets not republished. Source private tree 8422bc3572199cdd568211484e7a2d8110b65fa6. CI and deployment pending.
+
+
+## Later December 11 research
+17 curated Hekau XXII–XXXV, Oculus Heru II and Rosa Crucis summaries; 22 new equal-weight references. Original stereo and weighted studies remain described, not reproduced. 274 total catalog references, 57 companion studies. Source-rounded values labeled; founder catalog preserved. Full CI and production verification pending.
