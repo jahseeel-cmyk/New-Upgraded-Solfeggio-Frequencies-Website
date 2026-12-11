@@ -15,7 +15,7 @@ test('directory links the three catalogs and their map node', async ({ page }) =
 
 test('frequency catalog compares exact values and restores a shared selection', async ({ page }) => {
   await page.goto('/frequencies.html?group=Genesis&sort=frequency#library');
-  await expect(page.locator('#count')).toContainText('10 of 93');
+  await expect(page.locator('#count')).toContainText('10 of 134');
   await expect(page.locator('#cards h3').first()).toHaveText('174 · Foundation');
   await page.getByRole('button', { name: 'Compare 174 · Foundation' }).click();
   await expect(page.locator('#compareStatus')).toContainText('One reference selected');
