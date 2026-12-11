@@ -16,7 +16,7 @@ test("branch search combines terms, theme and evidence and accepts pi notation",
 
 test("catalog branches link to public records, existing instruments and connected map nodes", () => {
   const context = vm.createContext({ window: {} });
-  for (const file of ["atlas-data.js", "tree-data.js", "research-additions.js", "frequency-notes.js", "knowledge-graph.js"]) {
+  for (const file of ["atlas-data.js", "tree-data.js", "research-additions.js", "frequency-notes.js", "research-expansion.js", "knowledge-graph.js"]) {
     vm.runInContext(read(file), context);
   }
   const { GENESIS_DATA: atlas, GENESIS_GRAPH: graph } = context.window;

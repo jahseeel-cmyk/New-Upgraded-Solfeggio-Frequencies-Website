@@ -41,5 +41,6 @@ bind("chapter:9",["page:tree"],"Research navigation");
 bind("frequency:speculum",["lab:echo","gate-10","gate-11","gate-12","gate-13","gate-14"],"Related echo research");
 for(const id of ["heart3","heart4","aurea-native","aurea-norm","aurea-sum","genesis"])bind("frequency:"+id,["lab:morph","lab:phase"],"Harmonic comparison");
 for(const g of types){const group=notes[data.entries.find(e=>e.group===g).id].domains;for(const i of group)link("family:"+g,"domain-"+i,"Editorial family alignment");}
+if(window.GENESIS_EXPANSION){const expansion=window.GENESIS_EXPANSION;add("page:research-updates","New research","Page","/research-updates.html","December research expansion");link("page:research","page:research-updates","Recent research");link("page:catalogs","page:research-updates","Catalog additions");for(const [id,title,desc] of expansion.series){const p="page:research-"+id;add(p,title,"Page","/research-"+id+".html",desc);link("page:research-updates",p,"Research series");for(const s of expansion.studies.filter(x=>x.series===id)){link(p,"record:"+s.path,"Curated research summary");for(const id of s.tracks)link(p,"frequency:"+id,"Listening reference");}}}
 window.GENESIS_GRAPH={nodes,adj,edges};
 })();

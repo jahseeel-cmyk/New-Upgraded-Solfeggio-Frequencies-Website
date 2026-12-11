@@ -155,3 +155,10 @@ the checks.
 Physical device playback and connection-dependent Gate of Intention behavior still
 require verification. Experimental calibration and measured validation remain
 research workstreams. The public catalogs link to them as proposals where warranted.
+
+
+## December 11 — additive research expansion
+Research source revision cca10c67; website baseline 7d5a8cba. The original 93-entry catalog.json, atlas-data.js and explanatory notes remain unchanged. research-expansion.js adds 41 independently labeled model references, 24 archive records and 25 companion studies to the existing runtime. Five new topic pages plus a directory, connected to the existing catalogs, archive and map. The same live geometry, WAV synthesis and phase controls serve all 134 entries. No redesign, gate, community, media or database changes. Arcana phases retain [0,.32,.32]; other new references use zero-phase equal-amplitude previews rather than claiming original stereo or weighted render reproduction. Private original sources are not copied wholesale. Deferred: full Hebrew name validation, complete Neteru and historical seal inventories, biological and invocation models, full corpus and original media reconciliation. Numerical short-WAV and graph checks passed in connector-side JS (41 new files, 389 reachable nodes); complete npm/browser CI requested separately. No physical validation inferred. Rollback is removal of the additive script and linked pages; canonical catalog remains intact.
+
+### Responsive release correction
+First full browser run 48805619005: 415 passed, 26 failed, all at the studio page-width assertion (five desktop Chromium, 21 iPhone WebKit). Earlier WAV readiness, title, geometry canvas and duration assertions succeeded on affected pages. Scope the correction to studio panels: wrap long provenance/formulas, constrain grid children and preserve independently scrollable numeric tables. No hidden page overflow, no numerical changes, no removed tests. Re-run all 441 browser cases before declaring verified.
