@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
-const { entries } = JSON.parse(readFileSync(new URL('../../catalog.json', import.meta.url), 'utf8'));
+import '../../research-expansion.js';
+const { entries: foundingEntries } = JSON.parse(readFileSync(new URL('../../catalog.json', import.meta.url), 'utf8'));
 
 async function studio(page, id = 'g528') {
   await page.goto(`/frequency.html?track=${id}`);
@@ -11,6 +12,8 @@ async function modelTime(page) {
   const text = await page.locator('#geometryStats').textContent();
   return Number(text.match(/t = ([\d.]+)/)[1]);
 }
+
+const entries = [...foundingEntries, ...globalThis.GENESIS_EXPANSION.entries];
 
 // Cover each route without replacing the browser's audio/canvas APIs with mocks.
 for (const entry of entries) {

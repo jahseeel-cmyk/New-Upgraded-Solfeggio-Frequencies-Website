@@ -1,11 +1,11 @@
 import { expect, test } from '@playwright/test';
 
-test('directory links the three catalogs and their map node', async ({ page }) => {
+test('directory links the catalogs and recent research and their map node', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('link', { name: 'Browse the catalogs', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Explore the Genesis catalogs' })).toBeVisible();
   const directory = page.getByRole('navigation', { name: 'Genesis catalogs', exact: true });
-  await expect(directory.getByRole('link')).toHaveCount(3);
+  await expect(directory.getByRole('link')).toHaveCount(4);
   await expect(directory.getByRole('link', { name: /Browse frequencies/ })).toHaveAttribute('href', '/frequencies.html#library');
   await expect(directory.getByRole('link', { name: /Browse symbols/ })).toHaveAttribute('href', '/symbols.html');
   await expect(directory.getByRole('link', { name: /Browse research branches/ })).toHaveAttribute('href', '/branches.html');

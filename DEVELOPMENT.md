@@ -155,3 +155,7 @@ the checks.
 Physical device playback and connection-dependent Gate of Intention behavior still
 require verification. Experimental calibration and measured validation remain
 research workstreams. The public catalogs link to them as proposals where warranted.
+
+
+## December 11 — additive research expansion
+Research source revision cca10c67; website baseline 7d5a8cba. The original 93-entry catalog.json, atlas-data.js and explanatory notes remain unchanged. research-expansion.js adds 41 independently labeled model references, 24 archive records and 25 companion studies to the existing runtime. Five new topic pages plus a directory, connected to the existing catalogs, archive and map. The same live geometry, WAV synthesis and phase controls serve all 134 entries. No redesign, gate, community, media or database changes. Arcana phases retain [0,.32,.32]; other new references use zero-phase equal-amplitude previews rather than claiming original stereo or weighted render reproduction. Private original sources are not copied wholesale. Deferred: full Hebrew name validation, complete Neteru and historical seal inventories, biological and invocation models, full corpus and original media reconciliation. Numerical short-WAV and graph checks passed in connector-side JS (41 new files, 389 reachable nodes); complete npm/browser CI requested separately. No physical validation inferred. Rollback is removal of the additive script and linked pages; canonical catalog remains intact.
